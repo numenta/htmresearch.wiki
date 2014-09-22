@@ -1,6 +1,7 @@
 # Sensorimotor Temporal Memory
 
 ## Extraneous Predictions
+_September 22, 2014 - Chetan Surpur_
 
 Even after sufficient training, the temporal memory can make extraneous predictions during a sensorimotor sequence. This happens when patterns are shared between worlds.
 
