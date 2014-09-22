@@ -22,6 +22,6 @@ If we want the temporal memory layer to make fewer and more accurate predictions
 An open question with this approach is: how would it affect the pooling process, and the rate of learning? Because then, pooling would be dependent on which cells were correctly predicted, and which cells were correctly predicted would be dependent on pooling.
 
 #### Lateral connections
-_September 22, 2014_ - Subutai Ahmad
+_September 22, 2014 - Subutai Ahmad_
 
 We discussed adding lateral connections in Layer 4 to disambiguate. Now that we have winner cell hysteresis, this may work.
