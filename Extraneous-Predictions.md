@@ -1,7 +1,7 @@
 # Sensorimotor Temporal Memory
 
 ## Extraneous Predictions
-_September 22, 2014 - Chetan Surpur_
+_September 21, 2014 - Chetan Surpur_
 
 Even after sufficient training, the temporal memory can make extraneous predictions during a sensorimotor sequence. This happens when patterns are shared between worlds.
 
@@ -20,3 +20,8 @@ It's possible that this is perfectly acceptable, and the sensorimotor temporal m
 If we want the temporal memory layer to make fewer and more accurate predictions, we can use feedback from the pooling layer, which has information on which world we're currently in, to prime the temporal memory layer towards the best predictions. This would work by having the pooling layer feedback depolarize all the cells that represent valid transitions in this world (these are cells that the pooling layer has pooled over for this world). These cells would then win against other cells that could become predicted due to a given sensorimotor transition.
 
 An open question with this approach is: how would it affect the pooling process, and the rate of learning? Because then, pooling would be dependent on which cells were correctly predicted, and which cells were correctly predicted would be dependent on pooling.
+
+#### Lateral connections
+_September 22, 2014_ - Subutai Ahmad
+
+We discussed adding lateral connections in Layer 4 to disambiguate. Now that we have winner cell hysteresis, this may work.
