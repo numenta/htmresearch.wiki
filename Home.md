@@ -1,1 +1,1 @@
-Welcome to the nupic.research wiki!
+- [Open Questions](https://github.com/numenta/nupic.research/wiki/Open-Questions)
