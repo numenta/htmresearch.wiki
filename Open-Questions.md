@@ -1,1 +1,2 @@
-Open questions will be posted here.
+- Sensorimotor Temporal Memory
+    - [Extraneous Predictions](https://github.com/numenta/nupic.research/wiki/Extraneous-Predictions)
