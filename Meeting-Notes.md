@@ -1,3 +1,3 @@
-# Occasional notes from research meetings / office hours
+# Occasional notes from research meetings
 
 - [September 22](September22)
