@@ -1,1 +1,2 @@
 - [Open Questions](https://github.com/numenta/nupic.research/wiki/Open-Questions)
+- [Occasional Meeting Notes](https://github.com/numenta/nupic.research/wiki/Meeting-Notes)
