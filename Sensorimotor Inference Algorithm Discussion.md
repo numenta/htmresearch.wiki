@@ -18,7 +18,7 @@ While the input is unpredicted, the set of active columns should be changing. Bu
 
 - A layer will know whether its input from the lower layer was correctly predicted by that layer. This signal will simply be whether the input is sparse (predicted) or dense (unpredicted).
 
-### Algorithm rules
+### Algorithm rules (temporal pooling)
 
     If the input was predicted,
 
