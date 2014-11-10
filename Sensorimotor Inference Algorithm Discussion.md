@@ -22,7 +22,7 @@ While the input is unpredicted, the set of active columns should be changing. Bu
 
 Basic sensorimotor inference is a simple extension of Temporal Memory. [Please see this page for description of sensorimotor inference] (https://github.com/numenta/nupic.research/wiki/Sensorimotor-Inference-Algorithm). 
 
-### Algorithm rules (temporal pooling)
+### Algorithm description (temporal pooling)
 
 
     If the input was predicted,
