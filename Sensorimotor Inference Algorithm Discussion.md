@@ -18,7 +18,12 @@ While the input is unpredicted, the set of active columns should be changing. Bu
 
 - A layer will know whether its input from the lower layer was correctly predicted by that layer. This signal will simply be whether the input is sparse (predicted) or dense (unpredicted).
 
+### Algorithm description (sensorimotor inference) 
+
+Basic sensorimotor inference is a simple extension of Temporal Memory. [Please see this page for description of sensorimotor inference] (https://github.com/numenta/nupic.research/wiki/Sensorimotor-Inference-Algorithm). 
+
 ### Algorithm rules (temporal pooling)
+
 
     If the input was predicted,
 
