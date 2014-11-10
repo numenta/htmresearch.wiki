@@ -1,3 +1,5 @@
+October 23, 2014
+
 This document is a discussion of thoughts so far on the sensory-motor inference algorithm. It starts with a proposal for an algorithm that best matches all the desired criteria (of all the algorithms considered), followed by a set of possible modifications to the proposal and their impact, and a list of advantages and disadvantages of the proposal.
 
 ## Algorithm proposal
