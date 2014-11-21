@@ -290,7 +290,7 @@ Specifically, we want B in ABC (call it B') and B in XBY (call it B'') to be rep
 
 So we start by showing Y from the lower layer. Then, we move left to see B. However, this will activate the B' cells (rather than bursting the B columns), and it is the B' cells that will learn the sensory-motor transition Y => B.
 
-Thus, we need to pool over columns, so that when we need an unpredicted B, it will burst the column rather than drive a sparse set of pooling cells.
+Thus, we need to pool over columns, so that when we see an unpredicted B, it will burst the column rather than drive a sparse set of pooling cells.
 
 #### M2: Cells pool on their proximal dendrites, instead of columns, but all cells in a column pool identically
 
