@@ -212,6 +212,8 @@ It's not like the pooling columns are actually meaningfully representing the inp
 
 This question gets at the heart of: Is there any meaning to overlap between active pooling columns? Does that somehow represent semantic similarity in the inputs that they are pooling over?
 
+One answer to this question is: consider what happens in the case of always unpredicted input. Then no pooling will occur, but we would still want robustness against spatial noise when selecting columns to become active. That's one reason we need the Spatial Pooler inhibition rule when selecting active columns in the pooling layer.
+
 #### Q7: Is there a capacity issue with pooling?
 
 If there is one proximal dendrite per column, and 100 columns with 2% sparsity, that means they can form 50 unique pools. If there are two dendrites per column, they can form 100 unique pools. Is this enough?
