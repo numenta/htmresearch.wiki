@@ -226,6 +226,8 @@ Especially in the case of pooling over high-order sequences, we may need to pool
 
 This would mean that the pooling layer would form extraneous pooling connections while the input was unpredicted. Is this an issue? Probably not.
 
+Note that this conflicts with Q3.
+
 #### Q9: How do we handle pooling of semantically similar patterns?
 
 The representations at the top the hierarchy should have SDR properties. Similar representations should represent semantically similar pools of input. How does this arise from the algorithm?
