@@ -278,7 +278,7 @@ The major disadvantage with this modification is that during flash inference, in
 
 Here is an example of where this breaks:
 
-Let's say a sensory-motor layer has learned all transitions in the following world:
+Let's say a sensory-motor pooling layer has learned all transitions in the following world:
 
     ABC
 
