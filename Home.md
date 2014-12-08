@@ -1,2 +1,3 @@
+- [Current Research Tasks](https://github.com/numenta/nupic.research/wiki/Current-Research-Tasks)
 - [Open Questions](https://github.com/numenta/nupic.research/wiki/Open-Questions)
 - [Occasional Meeting Notes and Progress Reports](https://github.com/numenta/nupic.research/wiki/Meeting-and-Progress-Notes)
