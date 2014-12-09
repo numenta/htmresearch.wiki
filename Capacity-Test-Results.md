@@ -19,6 +19,22 @@
 
 [results_10-8-14_a.xlsx](files/capacity_test/results_10-8-14_a.xlsx)
 
+## Test B
+
+### Parameters
+
+    nSensor: 1024
+    wSensor: 20
+    nMotor: 1024
+    wMotor: 20
+    (TM) maxSegmentsPerCell: infinite
+    (TP) potentialPct: 0.9
+    (TP) initConnectedPct: 0.5
+
+### Results
+
+[results_10-8-14_b.xlsx](files/capacity_test/results_10-8-14_b.xlsx)
+
 # *12/9/14*
 
 - [Lateral connections in L4](https://github.com/numenta/nupic.research/wiki/Modification-to-sensory-motor-temporal-memory-(Layer-4)-algorithm)
