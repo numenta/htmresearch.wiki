@@ -1,11 +1,11 @@
-*10/8/14*
+# *10/8/14*
 
 - External context-free sensory signal + motor signal in L4
 - Unlimited segments per cell in L4
 
-# Test A
+## Test A
 
-## Parameters
+### Parameters
 
     nSensor: 512
     wSensor: 20
@@ -15,18 +15,18 @@
     (TP) potentialPct: 0.9
     (TP) initConnectedPct: 0.5
 
-## Results
+### Results
 
 [...]
 
-*12/9/14*
+# *12/9/14*
 
 - [Lateral connections in L4](https://github.com/numenta/nupic.research/wiki/Modification-to-sensory-motor-temporal-memory-(Layer-4)-algorithm)
 - Limited number of segments per cell in L4
 
-# Test A
+## Test A
 
-## Parameters
+### Parameters
 
     nSensor: 512
     wSensor: 20
@@ -36,6 +36,6 @@
     (TP) potentialPct: 0.9
     (TP) initConnectedPct: 0.5
 
-## Results
+### Results
 
 [...]
