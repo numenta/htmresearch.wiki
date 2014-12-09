@@ -39,3 +39,19 @@
 ### Results
 
 [results_12-9-14_a.xlsx](files/capacity_test/results_12-9-14_a.xlsx)
+
+## Test B
+
+### Parameters
+
+    nSensor: 1024
+    wSensor: 20
+    nMotor: 1024
+    wMotor: 20
+    (TM) maxSegmentsPerCell: 254
+    (TP) potentialPct: 0.9
+    (TP) initConnectedPct: 0.5
+
+### Results
+
+[results_12-9-14_b.xlsx](files/capacity_test/results_12-9-14_b.xlsx)
