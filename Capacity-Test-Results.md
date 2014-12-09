@@ -7,13 +7,13 @@
 
 ## Parameters
 
-nSensor: 512
-wSensor: 20
-nMotor: 512
-wMotor: 20
-potentialPct: 0.9
-initConnectedPct: 0.5
-maxSegmentsPerCell: 254
+    nSensor: 512
+    wSensor: 20
+    nMotor: 512
+    wMotor: 20
+    potentialPct: 0.9
+    initConnectedPct: 0.5
+    maxSegmentsPerCell: 254
 
 ## Results
 
