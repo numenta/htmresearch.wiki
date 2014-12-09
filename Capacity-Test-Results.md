@@ -11,9 +11,9 @@
     wSensor: 20
     nMotor: 512
     wMotor: 20
-    potentialPct: 0.9
-    initConnectedPct: 0.5
-    maxSegmentsPerCell: 254
+    (TM) maxSegmentsPerCell: 254
+    (TP) potentialPct: 0.9
+    (TP) initConnectedPct: 0.5
 
 ## Results
 
