@@ -40,6 +40,8 @@
 - [Lateral connections in L4](https://github.com/numenta/nupic.research/wiki/Modification-to-sensory-motor-temporal-memory-(Layer-4)-algorithm)
 - Limited number of segments per cell in L4
 
+Note: Some of the `distinctness confusion` readings seem messed up: see [this issue](https://github.com/numenta/nupic.research/issues/89).
+
 ## Test A
 
 ### Parameters
