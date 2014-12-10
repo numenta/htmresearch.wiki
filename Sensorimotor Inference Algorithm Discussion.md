@@ -192,7 +192,7 @@ The problem with this is that the first transition (A => Y) won't be pooled over
 
 Or maybe this whole problem isn't a big issue, since it might be very unlikely to actually occur.
 
-Edit (12/9/14): We definitely want to do this. We want the pooled representations to reflect the particular world being represented, not just a single element in the world. This is achieved by selecting pooling cells that are driven by the first predicted (sparse) input cells, rather than by the (dense) input in the previous timestep. **TODO: Update learning rule above to reflect this decision.**
+*Edit (12/9/14)*: We definitely want to do this. We want the pooled representations to reflect the particular world being represented, not just a single element in the world. This is achieved by selecting pooling cells that are driven by the first predicted (sparse) input cells, rather than by the (dense) input in the previous timestep. **TODO: Update learning rule above to reflect this decision.**
 
 #### Q4: Do we need cell hysteresis for sensory-motor learning?
 
