@@ -2,7 +2,7 @@ Here we give definitions of the technical terms used in the research wiki.
 
 **Bursting** - A situation in which no cells of an active column predicted the column’s activity. In this case, all of the columns’ cells are set to active. This signifies that all temporal contexts are possible. Subsequent activity will eliminate the incorrect contexts and lock in to the sequence that is occurring, if any.
 
-**Dendrite** - 
+**Dendrite** - The branching structure of neurons that synapses form on. There are proximal (close to the soma) and distal (away from the soma) dendrites and segments along dendrites act as coincidence detectors. Dendritic spikes lead to depolarization of the cell body that we represent as a predicted state.
 
 **Flash inference** - Humans can identify objects in images that are flashed very briefly in front of them. Because there is not enough time for a saccade, we know that the brain, and thus our algorithms, should be able to activate stable representations at higher levels with a single "flash inference."
 
