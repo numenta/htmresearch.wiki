@@ -1,3 +1,5 @@
+_Note: The results below use an experiment setup that does not correctly test TP stability. Therefore these results are obsolete._
+
 # *10/8/14*
 
 - External context-free sensory signal + motor signal in L4
