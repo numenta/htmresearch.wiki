@@ -19,10 +19,12 @@
 
 ### Results
 
+[1024_strict.xlsx](files/capacity_test/2015-01-05/1024_strict.xlsx)
+
 #### 2 worlds, increasing # elements
 
-![](files/capacity_test/1024_strict_increasing_elements.png)
+![](files/capacity_test/2015-01-05/1024_strict_increasing_elements.png)
 
 #### 10 elements, increasing # worlds
 
-![](files/capacity_test/1024_strict_increasing_worlds.png)
+![](files/capacity_test/2015-01-05/1024_strict_increasing_worlds.png)
