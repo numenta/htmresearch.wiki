@@ -19,7 +19,7 @@ _Note: The results below use an experiment setup that does not correctly test TP
 
 ### Results
 
-[results_10-8-14_a.xlsx](files/capacity_test/results_10-8-14_a.xlsx)
+[results_10-8-14_a.xlsx](files/obsolete/capacity_test/results_10-8-14_a.xlsx)
 
 ## Test B
 
@@ -35,7 +35,7 @@ _Note: The results below use an experiment setup that does not correctly test TP
 
 ### Results
 
-[results_10-8-14_b.xlsx](files/capacity_test/results_10-8-14_b.xlsx)
+[results_10-8-14_b.xlsx](files/obsolete/capacity_test/results_10-8-14_b.xlsx)
 
 # *12/9/14*
 
@@ -56,7 +56,7 @@ _Note: The results below use an experiment setup that does not correctly test TP
 
 ### Results
 
-[results_12-9-14_a.xlsx](files/capacity_test/results_12-9-14_a.xlsx)
+[results_12-9-14_a.xlsx](files/obsolete/capacity_test/results_12-9-14_a.xlsx)
 
 ## Test B
 
@@ -72,4 +72,4 @@ _Note: The results below use an experiment setup that does not correctly test TP
 
 ### Results
 
-[results_12-9-14_b.xlsx](files/capacity_test/results_12-9-14_b.xlsx)
+[results_12-9-14_b.xlsx](files/obsolete/capacity_test/results_12-9-14_b.xlsx)
