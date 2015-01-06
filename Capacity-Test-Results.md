@@ -21,8 +21,8 @@
 
 #### 2 worlds, increasing # elements
 
-![](https://dl-web.dropbox.com/get/Screenshots/Screenshot%202015-01-05%2018.03.23.png?_subject_uid=130112&w=AACLlGdmBAc61PB5avCUqCuU90TYliIk_nZsE2zValdNpg)
+![](files/capacity_test/1024_strict_increasing_elements.png)
 
 #### 10 elements, increasing # worlds
 
-![](https://dl-web.dropbox.com/get/Screenshots/Screenshot%202015-01-05%2018.04.23.png?_subject_uid=130112&w=AACdKHH1BrMrsGBUdK3Qx3A1VArPax7RK8z3RlZM2MpZIw)
+![](files/capacity_test/1024_strict_increasing_worlds.png)
