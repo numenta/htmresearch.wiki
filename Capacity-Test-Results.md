@@ -58,3 +58,33 @@
 #### 10 elements, increasing # worlds
 
 ![](files/capacity_test/2015-01-05/1024_reasonable_increasing_worlds.png)
+
+## 1024 columns, reasonable parameters (v2)
+
+### Parameters
+
+	n: 1024
+	w: 20
+	tmParams:
+	  columnDimensions: [1024]
+	  minThreshold: 20
+	  activationThreshold: 20
+	  maxNewSynapseCount: 30
+	tpParams:
+	  columnDimensions: [1024]
+	  numActiveColumnsPerInhArea: 20
+	  potentialPct: 0.9
+	  initConnectedPct: 0.5
+	  poolingThreshUnpredicted: 0.4
+
+### Results
+
+[1024_reasonable2.xlsx](files/capacity_test/2015-01-05/1024_reasonable2.xlsx)
+
+#### 2 worlds, increasing # elements
+
+![](files/capacity_test/2015-01-05/1024_reasonable2_increasing_elements.png)
+
+#### 10 elements, increasing # worlds
+
+![](files/capacity_test/2015-01-05/1024_reasonable2_increasing_worlds.png)
