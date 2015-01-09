@@ -44,7 +44,7 @@
 
 ![](files/capacity_test/2015-01-05/1024_strict_increasing_worlds.png)
 
-## 1024 columns, reasonable parameters
+## 1024 columns, reasonable parameters (v1)
 
 ### Parameters
 
@@ -64,17 +64,17 @@
 
 ### Results
 
-[1024_reasonable.xlsx](files/capacity_test/2015-01-05/1024_reasonable.xlsx)
+[1024_reasonable1.xlsx](files/capacity_test/2015-01-05/1024_reasonable.xlsx)
 
 #### 2 worlds, increasing # elements
 
-![](files/capacity_test/2015-01-05/1024_reasonable_increasing_elements.png)
+![](files/capacity_test/2015-01-05/1024_reasonable1_increasing_elements.png)
 
 #### 10 elements, increasing # worlds
 
-![](files/capacity_test/2015-01-05/1024_reasonable_increasing_worlds.png)
+![](files/capacity_test/2015-01-05/1024_reasonable1_increasing_worlds.png)
 
-## 1024 columns, reasonable parameters (v2)
+## 1024 columns, reasonable parameters (v3)
 
 ### Parameters
 
@@ -94,12 +94,12 @@
 
 ### Results
 
-[1024_reasonable2.xlsx](files/capacity_test/2015-01-05/1024_reasonable2.xlsx)
+[1024_reasonable3.xlsx](files/capacity_test/2015-01-05/1024_reasonable3.xlsx)
 
 #### 2 worlds, increasing # elements
 
-![](files/capacity_test/2015-01-05/1024_reasonable2_increasing_elements.png)
+![](files/capacity_test/2015-01-05/1024_reasonable3_increasing_elements.png)
 
 #### 10 elements, increasing # worlds
 
-![](files/capacity_test/2015-01-05/1024_reasonable2_increasing_worlds.png)
+![](files/capacity_test/2015-01-05/1024_reasonable3_increasing_worlds.png)
