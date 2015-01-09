@@ -98,6 +98,8 @@
 
 #### 2 worlds, increasing # elements
 
+*Note: Only ran up to 80 elements, because any higher than that hit the synapse limit. Just be aware that the scale for this chart is different from the others.*
+
 ![](files/capacity_test/2015-01-05/1024_reasonable2_increasing_elements.png)
 
 #### 10 elements, increasing # worlds
