@@ -8,6 +8,8 @@
         connectedPermanence: 0.6
         permanenceIncrement: 0.1
         permanenceDecrement: 0.02
+        maxSegmentsPerCell: 255
+        maxSynapsesPerSegment: 255
     tpParams:
         synPermInactiveDec: 0
         synPermActiveInc: 0.001
