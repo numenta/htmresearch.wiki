@@ -1,5 +1,18 @@
 # January 5, 2015
 
+### Global parameters
+
+    tmParams:
+        cellsPerColumn: 8
+        initialPermanence: 0.5
+        connectedPermanence: 0.6
+        permanenceIncrement: 0.1
+        permanenceDecrement: 0.02
+    tpParams:
+        synPermInactiveDec: 0
+        synPermActiveInc: 0.001
+        synPredictedInc: 0.5
+
 ## 1024 columns, strict parameters
 
 ### Parameters
