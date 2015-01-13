@@ -135,3 +135,65 @@
 #### 10 elements, increasing # worlds
 
 ![](files/capacity_test/2015-01-05/1024_reasonable3_increasing_worlds.png)
+
+## 2048 columns, reasonable parameters (v1)
+
+### Parameters
+
+	n: 2048
+	w: 40
+	tmParams:
+	  columnDimensions: [2048]
+	  minThreshold: 40
+	  activationThreshold: 40
+	  maxNewSynapseCount: 60
+	tpParams:
+	  columnDimensions: [2048]
+	  numActiveColumnsPerInhArea: 40
+	  potentialPct: 0.9
+	  initConnectedPct: 0.5
+	  poolingThreshUnpredicted: 0.4
+
+### Results
+
+[2048_reasonable1.xlsx](files/capacity_test/2015-01-05/2048_reasonable.xlsx)
+
+#### 2 worlds, increasing # elements
+
+![](files/capacity_test/2015-01-05/2048_reasonable1_increasing_elements.png)
+
+#### 10 elements, increasing # worlds
+
+![](files/capacity_test/2015-01-05/2048_reasonable1_increasing_worlds.png)
+
+## 2048 columns, reasonable parameters (v2)
+
+### Parameters
+
+	n: 2048
+	w: 40
+	tmParams:
+	  columnDimensions: [2048]
+	  minThreshold: 20
+	  activationThreshold: 20
+	  maxNewSynapseCount: 30
+	tpParams:
+	  columnDimensions: [2048]
+	  numActiveColumnsPerInhArea: 40
+	  potentialPct: 0.9
+	  initConnectedPct: 0.5
+	  poolingThreshUnpredicted: 0.4
+
+### Results
+
+[2048_reasonable2.xlsx](files/capacity_test/2015-01-05/2048_reasonable2.xlsx)
+
+#### 2 worlds, increasing # elements
+
+*Note: Only ran up to 80 elements, because any higher than that hit the synapse limit. Just be aware that the scale for this chart is different from the others.*
+
+![](files/capacity_test/2015-01-05/2048_reasonable2_increasing_elements.png)
+
+#### 10 elements, increasing # worlds
+
+![](files/capacity_test/2015-01-05/2048_reasonable2_increasing_worlds.png)
