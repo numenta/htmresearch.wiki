@@ -1,5 +1,12 @@
 *January 5, 2015*
 
+# Motivation and Goals
+
+Why are we doing this? 
+Why is it important?
+What would we like to see?
+How does this impact future work?
+
 # Description
 
 This is an experiment that tests the capacity of the sensorimotor inference and temporal pooling algorithms.
