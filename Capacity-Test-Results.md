@@ -156,6 +156,8 @@
 
 ### Results
 
+*Note: Notice that the scale for these charts is different from the others, since it skips by 20 instead of by 10. This was to speed up the tests.*
+
 [2048_reasonable1.xlsx](files/capacity_test/2015-01-05/2048_reasonable.xlsx)
 
 #### 2 worlds, increasing # elements
@@ -186,11 +188,11 @@
 
 ### Results
 
+*Note: Notice that the scale for these charts is different from the others, since it skips by 20 instead of by 10. This was to speed up the tests.*
+
 [2048_reasonable2.xlsx](files/capacity_test/2015-01-05/2048_reasonable2.xlsx)
 
 #### 2 worlds, increasing # elements
-
-*Note: Only ran up to 80 elements, because any higher than that hit the synapse limit. Just be aware that the scale for this chart is different from the others.*
 
 ![](files/capacity_test/2015-01-05/2048_reasonable2_increasing_elements.png)
 
