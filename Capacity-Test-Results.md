@@ -12,9 +12,19 @@ The setup for the experiment is as follows:
 4. As the agent moves around the different worlds, record the activations of layer 4 and layer 3.
 5. Train the layers by having the agent do an exhaustive sweep for each world, moving from every element to every other element in the world, with resets in between worlds.
 6. Test by having the agent move for some number of iterations randomly within each world, with resets in between worlds.
-7. Characterize the representations formed in the temporal pooling layer of each world as the agent moves around. We are interested in two metrics: stability and distinctness (see details below).
+7. Characterize the representations formed in the temporal pooling layer of each world as the agent moves around. We are interested in two metrics: stability and distinctness (see section "Metrics" below).
 8. Fix M, and increase N. Record the effect on stability and distinctness.
 9. Fix N, and increase M. Record the effect on stability and distinctness.
+
+### Metrics
+
+#### Stability
+
+Stability is measured by looking at the temporal pooler representation at each iteration as the agent moves around a particular world, and comparing against every other iteration *in that same world*. It is represented as the number of cells active minus the number of cells overlapping between the representations. Perfect stability is a value of 0.
+
+#### Distinctness
+
+Distinctness is measured by looking at the temporal pooler representation at each iteration as the agent moves around a particular world, and comparing against every other iteration *in every other world*. It is represented as the number of cells overlapping between the representations. Perfect distinctness is a value of 0.
 
 ### Global parameters
 
