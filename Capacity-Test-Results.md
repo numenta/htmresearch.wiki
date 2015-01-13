@@ -20,11 +20,11 @@ The setup for the experiment is as follows:
 
 ### Stability
 
-Stability is measured by looking at the temporal pooler representation at each iteration as the agent moves around a particular world, and comparing against every other iteration *in that same world*. It is represented as the number of cells active minus the number of cells overlapping between the representations. Perfect stability is a value of 0.
+Stability is measured by looking at the temporal pooler representation at each iteration as the agent moves around a particular world, and comparing against every other iteration *in that same world*. Stability confusion is represented as the number of cells active minus the number of cells overlapping between the representations. Perfect stability is a confusion value of 0.
 
 ### Distinctness
 
-Distinctness is measured by looking at the temporal pooler representation at each iteration as the agent moves around a particular world, and comparing against every other iteration *in every other world*. It is represented as the number of cells overlapping between the representations. Perfect distinctness is a value of 0.
+Distinctness is measured by looking at the temporal pooler representation at each iteration as the agent moves around a particular world, and comparing against every other iteration *in every other world*. Distinctness confusion is represented as the number of cells overlapping between the representations. Perfect distinctness is a confusion value of 0.
 
 # Experiment
 
@@ -227,3 +227,7 @@ Distinctness is measured by looking at the temporal pooler representation at eac
 #### 10 elements, increasing # worlds
 
 ![](files/capacity_test/2015-01-05/2048_reasonable2_increasing_worlds.png)
+
+# Discussion
+
+It took several iterations of parameter tuning to find a good set of parameters, and there may be a better set yet. But the best results so far came from **1024 columns, reasonable parameters (v3)**. With this parameter set, we can handle up to **2 worlds, 90 elements** and up to **70 worlds, 10 elements** with max stability confusion and max distinctness confusion under 6 (out of 20 cells).
