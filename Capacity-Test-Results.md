@@ -230,4 +230,4 @@ Distinctness is measured by looking at the temporal pooler representation at eac
 
 # Discussion
 
-It took several iterations of parameter tuning to find a good set of parameters, and there may be a better set yet. But the best results so far came from **1024 columns, reasonable parameters (v3)**. With this parameter set, we can handle up to **2 worlds, 90 elements** and up to **70 worlds, 10 elements** with max stability confusion and max distinctness confusion under 6 (out of 20 cells).
+It took several iterations of parameter tuning to find a good set of parameters, and there may be a better set yet. But the best results so far came from **1024 columns, reasonable parameters (v3)**. With this parameter set, we can handle up to **2 worlds, 90 elements** and up to **70 worlds, 10 elements** with max stability confusion and max distinctness confusion less than or equal to 6 (out of 20 cells).
