@@ -250,3 +250,5 @@ With the strict parameter set, max stability confusion would spike to 20 at a di
 Going to 2048 columns (and scaling all the parameters up appropriately) didn't seem to make a huge difference in capacity. It still broke around the same places, whether using the same activation thresholds as in the 1024 column experiments, or using double the thresholds. This is somewhat surprising, especially for the experiment increasing the number of worlds, since it begs the question: what exactly is happening in layer 3 when capacity runs out as the number of worlds increases?
 
 **Add some notes about speed optimization. Where are the bottlenecks? What did you do and what is left to do?**
+
+**What do you think is left to do? e.g. discuss the online learning issue.**
