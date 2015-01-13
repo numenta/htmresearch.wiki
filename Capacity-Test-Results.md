@@ -1,6 +1,6 @@
-# January 5, 2015
+*January 5, 2015*
 
-## Description
+# Description
 
 This is an experiment that tests the capacity of the sensorimotor inference and temporal pooling algorithms.
 
@@ -26,7 +26,7 @@ Stability is measured by looking at the temporal pooler representation at each i
 
 Distinctness is measured by looking at the temporal pooler representation at each iteration as the agent moves around a particular world, and comparing against every other iteration *in every other world*. It is represented as the number of cells overlapping between the representations. Perfect distinctness is a value of 0.
 
-## Experiment
+# Experiment
 
 ### Global parameters
 
