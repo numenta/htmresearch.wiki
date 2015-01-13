@@ -1,6 +1,6 @@
 # January 5, 2015
 
-### Description
+## Description
 
 This is an experiment that tests the capacity of the sensorimotor inference and temporal pooling algorithms.
 
@@ -16,15 +16,17 @@ The setup for the experiment is as follows:
 8. Fix M, and increase N. Record the effect on stability and distinctness.
 9. Fix N, and increase M. Record the effect on stability and distinctness.
 
-### Metrics
+## Metrics
 
-#### Stability
+### Stability
 
 Stability is measured by looking at the temporal pooler representation at each iteration as the agent moves around a particular world, and comparing against every other iteration *in that same world*. It is represented as the number of cells active minus the number of cells overlapping between the representations. Perfect stability is a value of 0.
 
-#### Distinctness
+### Distinctness
 
 Distinctness is measured by looking at the temporal pooler representation at each iteration as the agent moves around a particular world, and comparing against every other iteration *in every other world*. It is represented as the number of cells overlapping between the representations. Perfect distinctness is a value of 0.
+
+## Experiment
 
 ### Global parameters
 
