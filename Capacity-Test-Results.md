@@ -70,6 +70,7 @@ Distinctness is measured by looking at the temporal pooler representation at eac
 	  numActiveColumnsPerInhArea: 20
 	  potentialPct: 0.9
 	  initConnectedPct: 0.5
+	  poolingThreshUnpredicted: 0.0
 
 ### Results
 
