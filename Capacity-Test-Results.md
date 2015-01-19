@@ -11,24 +11,16 @@ Towards these goals, we have implemented an experiment that tests the capacity o
 The setup for the experiment is as follows:
 
 1. Create N worlds, each made up of M elements. Each element is a random (and unique) SDR. For example, if N=3 and M=4, the worlds would look like: ABCD, EFGH, IJKL.
-
 2. An agent can move around a world and perceive elements.
-
 3. Set up two HTM layers, one sensorimotor layer 4, and one temporal pooling layer 3 (which pools over layer 4). When the agent perceives an element, its SDR activates columns in layer 4.
-
 4. As the agent moves around the different worlds, record the activations of layer 4 and layer 3.
-
 5. Train the layers by having the agent do exhaustive sweeps for each world, moving from every element to every other element in the world, with resets in between worlds.
-a. With learning enabled in layer 4 and disabled in layer 3, do two exhaustive sweeps through each world.
-b. With learning disabled in layer 4 and enabled in layer 3, do one exhaustive sweep through each world.
-Note: Ideally, we would want to be able to keep learning enabled in both layers simultaneously while training, but for now this was the easiest way to have controlled learning and get good results.
-
+  a. With learning enabled in layer 4 and disabled in layer 3, do two exhaustive sweeps through each world.
+  b. With learning disabled in layer 4 and enabled in layer 3, do one exhaustive sweep through each world.
+*Note: Ideally, we would want to be able to keep learning enabled in both layers simultaneously while training, but for now this was the easiest way to have controlled learning and get good results.*
 6. Test by having the agent move for some number of iterations randomly within each world, with resets in between worlds.
-
 7. Characterize the representations formed in the temporal pooling layer of each world as the agent moves around. We are interested in two metrics: stability and distinctness (see section "Metrics" below).
-
 8. Fix M, and increase N. Record the effect on stability and distinctness.
-
 9. Fix N, and increase M. Record the effect on stability and distinctness.
 
 ## Metrics
