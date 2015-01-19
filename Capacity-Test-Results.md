@@ -2,27 +2,33 @@
 
 # Motivation and Goals
 
-Why are we doing this? 
-Why is it important?
-What would we like to see?
-How does this impact future work?
+The sensorimotor inference and temporal pooling algorithm will be at the heart of any HTM that learns while behaving and pursuing goals. Therefore it is important to test the algorithm's functionality and capacity, understand how well it works and when it starts breaking, and find a good set of parameters to work with. We would like to see that it can learn to model reasonably-sized scenarios within a single region, which we can then expand with a hierarchy. Once this is established, we can build on this fundamental mechanism towards goal-oriented behavior.
 
 # Description
 
-This is an experiment that tests the capacity of the sensorimotor inference and temporal pooling algorithms.
-
-**Why do we use random SDRs for each element? Is this a problem?**
+Towards these goals, we have implemented an experiment that tests the capacity of the sensorimotor inference and temporal pooling algorithms. It is a generalized sensorimotor learning problem that is not specific to any particular modality, but can be applied to any such modality. We wanted to measure the raw memorization capacity of the algorithm without taking advantage of generalization between patterns, so every pattern is represented in this experiment by a random SDR. This is the hardest scenario to learn in, requiring the most memory, so it should give us a good understanding of the boundary limits of the algorithm in a single region.
 
 The setup for the experiment is as follows:
 
-1. Create N worlds, each made up of M elements. Each element is a random (and unique) SDR. For example, if N=3 and M=4, the worlds would look like: ABCD, EFGH, IJKL. This is a generalized sensorimotor learning problem.
+1. Create N worlds, each made up of M elements. Each element is a random (and unique) SDR. For example, if N=3 and M=4, the worlds would look like: ABCD, EFGH, IJKL.
+
 2. An agent can move around a world and perceive elements.
+
 3. Set up two HTM layers, one sensorimotor layer 4, and one temporal pooling layer 3 (which pools over layer 4). When the agent perceives an element, its SDR activates columns in layer 4.
+
 4. As the agent moves around the different worlds, record the activations of layer 4 and layer 3.
-5. Train the layers by having the agent do an exhaustive sweep for each world, moving from every element to every other element in the world, with resets in between worlds.
+
+5. Train the layers by having the agent do exhaustive sweeps for each world, moving from every element to every other element in the world, with resets in between worlds.
+a. With learning enabled in layer 4 and disabled in layer 3, do two exhaustive sweeps through each world.
+b. With learning disabled in layer 4 and enabled in layer 3, do one exhaustive sweep through each world.
+Note: Ideally, we would want to be able to keep learning enabled in both layers simultaneously while training, but for now this was the easiest way to have controlled learning and get good results.
+
 6. Test by having the agent move for some number of iterations randomly within each world, with resets in between worlds.
+
 7. Characterize the representations formed in the temporal pooling layer of each world as the agent moves around. We are interested in two metrics: stability and distinctness (see section "Metrics" below).
+
 8. Fix M, and increase N. Record the effect on stability and distinctness.
+
 9. Fix N, and increase M. Record the effect on stability and distinctness.
 
 ## Metrics
