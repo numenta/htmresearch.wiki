@@ -275,4 +275,8 @@ Experiments took anywhere between 5 minutes to 12 hours to run for 1024 columns,
 
 ## Next steps
 
-**What do you think is left to do? e.g. discuss the online learning issue.**
+Here are some of the things we can do moving forward, in no particular order:
+
+- As mentioned above, we currently train layer 3 separate from layer 4 (by keeping learning enabled for only one at a time). We would like to either find good parameters or modify the algorithm such that we can keep learning enabled in both and train them simultaneously.
+- There is always optimization; we want to run the experiments faster. The current bottlenecks are: temporal pooling in python (which should use the `Connections` data structure), and the `computeActivity` function in the `Connections` data structure (which is the slowest part of the data structure).
+- Determine the capacity with varying both # of worlds and # of elements.
