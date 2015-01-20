@@ -251,9 +251,9 @@ Distinctness is measured by looking at the temporal pooler representation at eac
 
 # Discussion
 
-**Are these good results? Are they bad?**
-
 It took several iterations of parameter tuning to find a good set of parameters, and there may be a better set yet. But the best results so far came from **1024 columns, reasonable parameters (v3)**. With this parameter set, we can handle up to **2 worlds, 90 elements** and up to **70 worlds, 10 elements** with max stability confusion and max distinctness confusion less than or equal to 6 (out of 20 cells).
+
+These results are good because it means we can learn a fairly large number of transitions (2 worlds, 90 elements is a lot of transitions per world) in a single region. We expected that we could learn around 50 worlds in layer 3, considering that we are operating with 2% sparsity while leads to `100/2` perfectly unique sets of pooling cells. These results show that we can learn 70 worlds (with 10 elements each) before we start getting confused.
 
 With the strict parameter set, max stability confusion would spike to 20 at a discrete point. *In the experiment increasing the number of elements per world*, this point was the same point at which there was any bursting columns in layer 4. This makes sense because the strict parameter set causes the temporal pooler to stop pooling the moment there is any bursting at all. And bursting happens when layer 4 runs out of segments on its cells, and has to start deleting old segments to make room for new ones. *In the experiment increasing the number of worlds*, there was no bursting, since there aren't as many transitions per worlds for layer 4 to represent and therefore doesn't run out of segments. In fact, layer 4 was predicting perfectly the whole time. Therefore stability confusion spiked purely because of layer 3 running out of capacity; however it is not yet clear exactly why.
 
