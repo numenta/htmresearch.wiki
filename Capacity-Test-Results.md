@@ -259,6 +259,20 @@ With the strict parameter set, max stability confusion would spike to 20 at a di
 
 Going to 2048 columns (and scaling all the parameters up appropriately) didn't seem to make a huge difference in capacity. It still broke around the same places, whether using the same activation thresholds as in the 1024 column experiments, or using double the thresholds. This is somewhat surprising, especially for the experiment increasing the number of worlds, since it begs the question: what exactly is happening in layer 3 when capacity runs out as the number of worlds increases?
 
-**Add some notes about speed optimization. Where are the bottlenecks? What did you do and what is left to do?**
+## Optimization
+
+We had to make a number of optimizations to get the experiments running in reasonable time. Here are some of the optimizations we made:
+
+- Implemented a `Connections` data structure in C++, that implements the most time-intensive operations for a collection of cells, including computing the activity of the cells due to dendritic input.
+- Implemented a version of sensorimotor temporal memory that uses the `Connections` data structure.
+- Optimized the `Connections` data structure.
+- Optimized the python temporal pooling code.
+- Created a harness that runs experiments in parallel.
+- Ran experiments on a compute optimized EC2 instance.
+
+Experiments took anywhere between 5 minutes to 12 hours to run for 1024 columns, and up to 32 hours for 2048 columns. The runtime of each experiment is in the data files above.
+
+
+## Next steps
 
 **What do you think is left to do? e.g. discuss the online learning issue.**
