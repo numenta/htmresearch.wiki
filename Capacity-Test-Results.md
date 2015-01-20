@@ -259,6 +259,12 @@ With the strict parameter set, max stability confusion would spike to 20 at a di
 
 Going to 2048 columns (and scaling all the parameters up appropriately) didn't seem to make a huge difference in capacity. It still broke around the same places, whether using the same activation thresholds as in the 1024 column experiments, or using double the thresholds. This is somewhat surprising, especially for the experiment increasing the number of worlds, since it begs the question: what exactly is happening in layer 3 when capacity runs out as the number of worlds increases?
 
+## Looking at the breaking point
+
+In the experiment **1024 columns, reasonable parameters (v3)**, we start seeing the stability confusion go up at 80 worlds, 10 elements. This indicates that each world no longer has a single stable representation. However, it doesn't preclude the possibility of each world having a couple stable representations that it keeps toggling between. This wouldn't be so bad, because it could still be pooled into a single representation for the world at a higher level, or grouped together by a classifier. As long as distinctness confusion is low, it would be okay to see multiple stable clusters per world.
+
+Somehow, we should measure the representations of the worlds more finely, and determine how many clusters there are per world, to get a better sense of what the real breaking point is.
+
 ## Optimization
 
 We had to make a number of optimizations to get the experiments running in reasonable time. Here are some of the optimizations we made:
@@ -278,5 +284,6 @@ Experiments took anywhere between 5 minutes to 12 hours to run for 1024 columns,
 Here are some of the things we can do moving forward, in no particular order:
 
 - As mentioned above, we currently train layer 3 separate from layer 4 (by keeping learning enabled for only one at a time). We would like to either find good parameters or modify the algorithm such that we can keep learning enabled in both and train them simultaneously.
+- As mentioned above, we want to measure the stability of the representations more finely, and see if there are clusters of stability in the worlds.
 - There is always optimization; we want to run the experiments faster. The current bottlenecks are: temporal pooling in python (which should use the `Connections` data structure), and the `computeActivity` function in the `Connections` data structure (which is the slowest part of the data structure).
 - Determine the capacity with varying both # of worlds and # of elements.
