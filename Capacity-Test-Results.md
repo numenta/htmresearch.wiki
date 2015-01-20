@@ -48,6 +48,8 @@ Distinctness is measured by looking at the temporal pooler representation at eac
 
 # Experiment
 
+*Note: Some of the columns in the spreadsheets below are hidden (the ones between R and AR). Expand them if you want to see more information.*
+
 ### Global parameters
 
     tmParams:
