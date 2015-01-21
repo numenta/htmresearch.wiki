@@ -26,7 +26,6 @@ Basic sensorimotor inference is a simple extension of Temporal Memory. [Please s
 
 ### Algorithm description (temporal pooling)
 
-
     If the input was predicted,
 
         Pool input into the active columns (by adding segments to their dendrites connecting to this input).
