@@ -255,7 +255,7 @@ Distinctness is measured by looking at the temporal pooler representation at eac
 
 It took several iterations of parameter tuning to find a good set of parameters, and there may be a better set yet. But the best results so far came from **1024 columns, reasonable parameters (v3)**. With this parameter set, we can handle up to **2 worlds, 90 elements** and up to **70 worlds, 10 elements** with max stability confusion and max distinctness confusion less than or equal to 6 (out of 20 cells).
 
-These results are good because it means we can learn a fairly large number of transitions (2 worlds, 90 elements is a lot of transitions per world) in a single region. We expected that we could learn around 50 worlds in layer 3, considering that we are operating with 2% sparsity while leads to `100/2` perfectly unique sets of pooling cells. These results show that we can learn 70 worlds (with 10 elements each) before we start getting confused.
+These results are good because it means we can learn a fairly large number of transitions (2 worlds, 90 elements is a lot of transitions per world) in a single region. We expected that we could learn around 50 worlds in layer 3, considering that we are operating with 2% sparsity while leads to `100/2` perfectly unique sets of pooling cells (see section **Pooling capacity** below). These results show that we can learn 70 worlds (with 10 elements each) before we start getting confused.
 
 With the strict parameter set, max stability confusion would spike to 20 at a discrete point. *In the experiment increasing the number of elements per world*, this point was the same point at which there was any bursting columns in layer 4. This makes sense because the strict parameter set causes the temporal pooler to stop pooling the moment there is any bursting at all. And bursting happens when layer 4 runs out of segments on its cells, and has to start deleting old segments to make room for new ones. *In the experiment increasing the number of worlds*, there was no bursting, since there aren't as many transitions per worlds for layer 4 to represent and therefore doesn't run out of segments. In fact, layer 4 was predicting perfectly the whole time. Therefore stability confusion spiked purely because of layer 3 running out of capacity; however it is not yet clear exactly why.
 
@@ -268,6 +268,26 @@ Going to 2048 columns (and scaling all the parameters up appropriately) didn't s
 In the experiment **1024 columns, reasonable parameters (v3)**, we start seeing the stability confusion go up at 80 worlds, 10 elements. This indicates that each world no longer has a single stable representation. However, it doesn't preclude the possibility of each world having a couple stable representations that it keeps toggling between. This wouldn't be so bad, because it could still be pooled into a single representation for the world at a higher level, or grouped together by a classifier. As long as distinctness confusion is low, it would be okay to see multiple stable clusters per world.
 
 Somehow, we should measure the representations of the worlds more finely, and determine how many clusters there are per world, to get a better sense of what the real breaking point is.
+
+## Pooling capacity
+
+As mentioned above, for the temporal pooler, if there is one proximal dendrite with one segment per column and 100 columns with 2% sparsity, that means the temporal pooler can form 50 unique pools.
+
+To try and increase this capacity, what if we were to have multiple segments on the proximal dendrites, like we do with the distal dendrites?
+
+If there are two segments per proximal dendrite, the temporal pooler can form 100 unique pools. This is because each proximal dendrite can now participate in two pools. So the number of pools scales linearly with the number of segments per proximal dendrite. But we cannot keep adding segments and therefore synapses indefinitely.
+
+Another option is to have each cell in the column pool separately. This involves each cell having its own proximal dendrite, predicted inputs being pooled into these dendrites. The advantage of this is that it would increase the pooling capacity by a factor of the number of cells per column.
+
+The disadvantage with this modification is that during flash inference, individual pooling cells in columns will be activated, rather than bursting the column, as if to say "I do know which context I'm seeing this input in!" (even though there was in fact no prediction, and therefore no way to know the context).
+
+Here is an example of where this breaks:
+
+Let's say a sensory-motor pooling layer has learned all transitions in the world `ABC`. We want it to also learn the world `XBY`.
+
+Specifically, we want B in ABC (call it B') and B in XBY (call it B'') to be represented with different cells in the same columns. This will allow higher layers to pool separately over the different Bs, and not get confused.
+
+So we start by showing Y from the lower layer. Then, we move left to see B. However, this will activate the B' cells (rather than bursting the B columns), and it is the B' cells that will learn the sensory-motor transition Y => B.
 
 ## Optimization
 
