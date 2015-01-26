@@ -1,3 +1,5 @@
+This page will host materials covering a variety of AI & ML algorithms and methods.
+
 # Reinforcement Learning
 * Classic AI & ML
     - UC Berkeley CS188 [lecture video](https://www.youtube.com/watch?v=IXuHxkpO5E8)
