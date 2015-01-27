@@ -12,3 +12,4 @@ This page will host materials covering a variety of AI & ML algorithms and metho
     - [Neural Basis of Reinforcement Learning and Decision Making](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3490621/)
     - [Reinforcement Learning, High-Level Cognition, and the Human Brain](http://cdn.intechopen.com/pdfs-wm/36854.pdf)
     - [Hierarchical reinforcement learning and decision making](http://www.sciencedirect.com/science/article/pii/S0959438812000876)
+    - [Temporal Difference Models and Reward-Related Learning in the Human Brain](http://ac.els-cdn.com/S0896627303001697/1-s2.0-S0896627303001697-main.pdf?_tid=47d8a93e-a666-11e4-9174-00000aab0f27&acdnat=1422392075_3d5f3ef29051dec57c7996ea23c1d2e1)
