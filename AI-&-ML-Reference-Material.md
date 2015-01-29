@@ -6,7 +6,7 @@ This page will host materials covering a variety of AI & ML algorithms and metho
     - Relevant sections of [Artificial Intelligence: A Modern Approach](http://www.amazon.com/Artificial-Intelligence-Modern-Approach-3rd/dp/0136042597/ref=sr_1_1?s=books&ie=UTF8&qid=1422300541&sr=1-1&keywords=norvig) by Stuart Russell and Peter Norvig
     - [A Survey of Reinforcement Learning](http://www.cs.uic.edu/~piotr/cs594/PrashantRL.pdf)
     - [Reinforcement Learning in Robotics: A Survey](http://www.ri.cmu.edu/publication_view.html?pub_id=7451) - Has a practical, real-world perspective.
-    - [Reinforcement Learning: A Survey](http://arxiv.org/pdf/cs/9605103v1.pdf) - Old, but comprehensive.
+    - [Reinforcement Learning: A Survey](http://www.jair.org/papers/paper301.html) - Old, but comprehensive.
     - The popular ["TD-gammon"](http://www.bkgm.com/articles/tesauro/tdl.html) example
 * In the brain
     - [Neural Basis of Reinforcement Learning and Decision Making](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3490621/)
