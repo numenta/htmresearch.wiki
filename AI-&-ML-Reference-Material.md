@@ -8,6 +8,7 @@ This page will host materials covering a variety of AI & ML algorithms and metho
     - [Reinforcement Learning in Robotics: A Survey](http://www.ri.cmu.edu/publication_view.html?pub_id=7451) - Has a practical, real-world perspective.
     - [Reinforcement Learning: A Survey](http://www.jair.org/papers/paper301.html) - Old, but comprehensive.
     - The popular ["TD-gammon"](http://www.bkgm.com/articles/tesauro/tdl.html) example
+    - On the [differences between TD(lambda) and Q-learning](http://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=6374142&url=http%3A%2F%2Fieeexplore.ieee.org%2Fxpls%2Fabs_all.jsp%3Farnumber%3D6374142)
     - Our [presentation slides](https://drive.google.com/a/numenta.com/file/d/0B1_XUjaAXeV3dGhxWjRDN3RvbmM/view?usp=sharing) point to some useful papers as well.
 * In the brain
     - [Neural Basis of Reinforcement Learning and Decision Making](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3490621/)
