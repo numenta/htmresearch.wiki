@@ -66,7 +66,7 @@ Distinctness is measured by looking at the temporal pooler representation at eac
         synPredictedInc: 0.5
 
 ## 1024 columns, strict parameters
-These parameters are called strict because they place stringent requirements on the Temporal Memory's performance. Specifically, the maxNewSynapseCount is 40, which restricts the maximum number of synapses on a distal dendrite segment. The activationThreshold on dendrite activation is also 40. These two facts imply that a cell will only be predicted if one of its distal dendrite segments has all of its synapses active. Finally, the minThreshold for a cell to be selected as a learning cell is 40. In the Temporal Pooler, the poolingThreshUnpredicted is 0.0, which resets pooling cells at the first sign failing predictions in the Temporal Memory.
+These parameters are called strict because they place stringent requirements on the Temporal Memory's performance. Specifically, `maxNewSynapseCount` is equal to the number of active cells, which means there is no subsampling. The `activationThreshold` and `minThreshold` is also equal to the number of active cells. These two facts imply that a cell will only be predicted if one of its distal dendrite segments has all of its synapses active. In the Temporal Pooler, the `poolingThreshUnpredicted` is 0, which resets pooling cells at the first sign of failing predictions in the Temporal Memory.
 
 ### Parameters
 
@@ -97,7 +97,7 @@ These parameters are called strict because they place stringent requirements on 
 ![](files/capacity_test/2015-01-05/1024_strict_increasing_worlds.png)
 
 ## 1024 columns, reasonable parameters (v1)
-This parameter set is called reasonable since it relaxes the strict requirements of the strict set and uses "typical" parameter values. The temporal memory parameters allow for subsampling and prediction from incomplete sets of active cells. The Temporal Pooler will maintain its current pooling representation in the face of some temporal prediction error in the Temporal Memory
+This parameter set is called reasonable since it relaxes the strict requirements of the strict set and uses "typical" parameter values. The temporal memory parameters allow for subsampling and prediction from incomplete sets of active cells. The Temporal Pooler will maintain its current pooling representation in the face of some resonable temporal prediction error in the Temporal Memory.
 
 ### Parameters
 
