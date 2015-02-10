@@ -66,6 +66,7 @@ Distinctness is measured by looking at the temporal pooler representation at eac
         synPredictedInc: 0.5
 
 ## 1024 columns, strict parameters
+These parameters are called strict because they place stringent requirements on the Temporal Memory's performance. Specifically, the maxNewSynapseCount is 40, which restricts the maximum number of synapses on a distal dendrite segment. The activationThreshold on dendrite activation is also 40. These two facts imply that a cell will only be predicted if one of its distal dendrite segments has all of its synapses active. Finally, the minThreshold for a cell to be selected as a learning cell is 40. In the Temporal Pooler, the poolingThreshUnpredicted is 0.0, which resets pooling cells at the first sign failing predictions in the Temporal Memory.
 
 ### Parameters
 
@@ -96,6 +97,7 @@ Distinctness is measured by looking at the temporal pooler representation at eac
 ![](files/capacity_test/2015-01-05/1024_strict_increasing_worlds.png)
 
 ## 1024 columns, reasonable parameters (v1)
+This parameter set is called reasonable since it relaxes the strict requirements of the strict set and uses "typical" parameter values. The temporal memory parameters allow for subsampling and prediction from incomplete sets of active cells. The Temporal Pooler will maintain its current pooling representation in the face of some temporal prediction error in the Temporal Memory
 
 ### Parameters
 
@@ -271,7 +273,7 @@ Somehow, we should measure the representations of the worlds more finely, and de
 
 ## Pooling capacity
 
-As mentioned above, for the temporal pooler, if there is one proximal dendrite with one segment per column and 100 columns with 2% sparsity, that means the temporal pooler can form 50 unique pools.
+Define a pool as a set of inputs that can be grouped or "pooled together" by a column. In the temporal pooler, imagine there is one proximal dendrite with one segment per column and 100 columns with 2% sparsity. Then the temporal pooler can form 50 unique pools because each SDR must involve 2 unique columns and 100/50 = 2.
 
 To try and increase this capacity, what if we were to have multiple segments on the proximal dendrites, like we do with the distal dendrites?
 
