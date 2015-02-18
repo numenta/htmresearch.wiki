@@ -12,6 +12,8 @@ Here we give definitions of the technical terms used in the research wiki. Some 
 
 **Layer** - A cortical layer consisting of a set of columns and cells and the algorithms operating on them. This is different from the levels in a hierarchy; each level can contain multiple layers (layers 1-6 of the neocortex).
 
+**Mini-burst** - A stronger activation of a cell that occurs when it becomes active after having been predicted from the top-down 
+
 **Sensory-motor inference algorithm** - 
 
 **Temporal pooling** - See the HTM White Paper glossary
