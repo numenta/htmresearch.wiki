@@ -1,5 +1,4 @@
-temporal_pooler.py pseudocode
-https://github.com/numenta/nupic.research/blob/master/sensorimotor/sensorimotor/temporal_pooler.py
+[temporal_pooler.py](https://github.com/numenta/nupic.research/blob/master/sensorimotor/sensorimotor/temporal_pooler.py) pseudocode
 
 The temporal pooler attempts to form stable and unique representations of input sequences of active cells from Temporal Memory, but only if those cells were correctly predicted by Temporal Memory. If the active cell sequence was not predicted, a competition, similar to that of the spatial pooler's, is used to select
 active columns. In fact the first implementation inherits from the spatial pooler.
@@ -9,7 +8,7 @@ Temporal Memory, it enters a "pooling mode." A pooling column can, for a limited
 
 Pseudocode:
 
-  1) Calculate overlap:
+    Calculate overlap:
         Between correctly predicted input cells and pooling columns’ synapses
       		**if** learning
         			Use pooling columns' potential pool of synapses
@@ -26,12 +25,12 @@ Pseudocode:
    	# Unused, experimental idea
     	Add (large) parametric amount of overlap from bursting columns (false negatives) to all columns
 
-  2) Perform Spatial Pooler’s inhibition process returning a set of active columns
+    Perform Spatial Pooler’s inhibition process returning a set of active columns
 
-  3) Perform Spatial-Pooler-like learning based on active columns
+    Perform Spatial-Pooler-like learning based on active columns
      Stronger permanence change for synapses receiving correctly predicted (true positive) inputs. (No change for false positive connections)
 
-  4) Update columns’ pooling activity and compute current pooling columns
+    Update columns’ pooling activity and compute current pooling columns
     	**if** unpredicted inputs exceed threshold
                 Set all pooling activations to 0.0
     	**else**
