@@ -8,35 +8,34 @@ Temporal Memory, it enters a "pooling mode." A pooling column can, for a limited
 
 Pseudocode:
 
-    Calculate overlap:
+    1) Calculate overlap:
         Between correctly predicted input cells and pooling columns’ synapses
-      		**if** learning
+      		if learning
         			Use pooling columns' potential pool of synapses
-      		**else** 
+      		else 
         			Use pooling columns' connected synapses
-      		This type of overlap is heavily weighted compared to the others
+      		(This type of overlap is heavily weighted compared to the others)
 	
-	Between active input cells and all columns
-   	   	Based on connected synapses (as in SP)
- 	 
+        Between active input cells and all columns
+            Based on connected synapses (as in SP)
         Between correctly predicted input cells and all columns
       		Based on connected synapses (as in SP)
-
-   	# Unused, experimental idea
+        # Unused, experimental idea
     	Add (large) parametric amount of overlap from bursting columns (false negatives) to all columns
 
-    Perform Spatial Pooler’s inhibition process returning a set of active columns
+    2) Perform Spatial Pooler’s inhibition process returning a set of active columns
 
-    Perform Spatial-Pooler-like learning based on active columns
-     Stronger permanence change for synapses receiving correctly predicted (true positive) inputs. (No change for false positive connections)
+    3) Perform Spatial-Pooler-like learning based on active columns
+        Stronger permanence change for synapses receiving correctly predicted (true positive) inputs. 
+        (No change for false positive connections)
 
-    Update columns’ pooling activity and compute current pooling columns
-    	**if** unpredicted inputs exceed threshold
+    4) Update columns’ pooling activity and compute current pooling columns
+    	if unpredicted inputs exceed threshold
                 Set all pooling activations to 0.0
-    	**else**
-      		**for** all pooling columns
+    	else
+      		for all pooling columns
         	        Decay pooling activation
-     		**for** all active columns receiving any true positive inputs
+     		for all active columns receiving any true positive inputs
        			Set pooling activation to parameter value
 
-    	**return** columns having non-zero pooling activation
+    	return columns having non-zero pooling activation
