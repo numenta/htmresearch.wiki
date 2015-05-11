@@ -17,33 +17,6 @@
 `maxUnionActivity` -­ Maximum allowed size of the union SDR as a percentage of the number of Union Pooler cells 
 
 ### Algorithm
-      # Compute current active cells based on current input 
-       activeOverlaps = calcOverlap(activeInput) 
-      predictedActiveOverlaps = calcOverlap(predictedActiveInput) 
-      totalOverlap = (activeOverlaps * activeOverlapWeight + 
-		 predictedActiveOverlaps * predictedActiveOverlapWeight) 
 
-      boostedOverlaps = boost * totalOverlap if learn else totalOverlap 
 
-      activeCells = inhibitColumns(boostedOverlaps) 
-
-      # Perform Spatial Pooler learning algorithm with boosting
-adaptSynapses(activeInput, activeCells)
-updateDutyCycles(totalOverlap, activeCells)
-bumpUpWeakColumns()
-updateBoostFactors()
-if isUpdateRound():
-  updateInhibitionRadius()
-  updateMinDutyCycles()
-
-# Update Union SDR based on new set of active cells
-decayFunction.decay(poolingActivation) 
-# Add to the poolingActivation of those active Union Pooler cells receiving input from active inputs
-addToPoolingActivation(activeCells, activeOverlaps)
-
-# Add to the poolingActivation of those active Union Pooler cells receiving input from active-predicted inputs
-addToPoolingActivation(activeCells, predictedActiveOverlaps) 
-# Compute the current most salient cells in terms of poolingActivation. (Cells with zero poolingActivation cannot win)
-unionSDR = getMostActiveCells(poolingActivation, columnCount * maxUnionActivity)
-return unionSDR
 
