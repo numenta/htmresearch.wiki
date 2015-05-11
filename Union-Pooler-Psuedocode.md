@@ -40,10 +40,10 @@ Note: This algorithm is a work in progress. (5.11.15)
     # Update Union SDR based on new set of active cells
     decayFunction.decay(poolingActivation) 
 
-    # Add to the poolingActivation of those active Union Pooler cells receiving input from active inputs
+    # Add to the poolingActivation of those active Union Pooler cells receiving active inputs
     addToPoolingActivation(activeCells, activeOverlaps)
 
-    # Same for Union Pooler cells receiving input from active-predicted inputs
+    # Same for Union Pooler cells receiving active-predicted inputs
     addToPoolingActivation(activeCells, predictedActiveOverlaps) 
 
     # Compute the current most salient cells in terms of poolingActivation. 
