@@ -1,5 +1,14 @@
 This page will host materials covering a variety of AI & ML algorithms and methods.
 
+# Natural Language Processing (NLP)
+* NLP fundamentals
+    - [Stanford NLP lecture videos](https://www.youtube.com/watch?v=nfoudtpBV68&list=PL6397E4B26D00A269) by Professors Dan Jurafski, Chris Manning
+    - [NLP overview lecture](https://www.youtube.com/watch?v=eKZCN03gNpg) from Carnegie Mellon course 'Graduate Artificial Intelligence'
+* Applying NLP
+    - [Python Natural Language Toolkit Book](http://www.nltk.org/book)
+    - [Cortical.io API demos](http://www.cortical.io/resources_apidocumentation.html)
+        - *navigate to Quickstart -> REST API -> Interactive API*
+
 # Reinforcement Learning
 * Classic AI & ML
     - UC Berkeley CS188 [lecture video](https://www.youtube.com/watch?v=IXuHxkpO5E8)
