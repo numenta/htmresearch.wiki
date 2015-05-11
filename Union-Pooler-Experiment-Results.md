@@ -22,4 +22,4 @@ For the test phase, we run Temporal Memory-Union Pooler network once on each seq
 
 Results
 
-
+![2048 Baseline](http://imgur.com/gallery/YJnqOKy/new)
