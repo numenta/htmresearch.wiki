@@ -1,6 +1,6 @@
 # Union Pooler Experiment Results
 
-## Union SDR Overlap
+## Experiment: Union SDR Overlap
 
 The idea of this experiment is to compare the overlap between the union SDRs that the Union Pooler creates in the case where the Temporal Memory has learned and in the case where it has not.
 
