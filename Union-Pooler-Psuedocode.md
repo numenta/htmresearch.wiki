@@ -37,7 +37,7 @@ Note: This algorithm is a work in progress. (5.11.15)
         updateInhibitionRadius()
         updateMinDutyCycles()
 
-    # Update Union SDR based on new set of active cells
+    # Update Union SDR based on new set of active cells; decrement pooling activation of all cells
     decayFunction.decay(poolingActivation) 
 
     # Add to the poolingActivation of those active Union Pooler cells receiving active inputs
