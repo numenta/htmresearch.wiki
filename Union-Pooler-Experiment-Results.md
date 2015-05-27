@@ -16,11 +16,11 @@ For training there are two conditions:
 
 Note that this implies the Union Pooler was never trained.
 
-For the test phase, we run Temporal Memory-Union Pooler network once on each sequence with learning off. Afterwards, record a trace of Union SDRs. The control and experimental conditions were run separately, then we compute the overlap (intersection) between the two Union SDR traces.
+For the test phase, we run Temporal Memory-Union Pooler network once on each sequence with learning off. We verified that there are no bursting columns in the Temporal Memory during this phase, i.e., the sequences were learned completely. Afterwards, record a trace of Union SDRs. The control and experimental conditions were run separately, then we compute the overlap (intersection) between the two Union SDR traces.
 
 ### Code and Parameters
 
-Parameters used for 2048 cell baseline are [here](https://github.com/numenta/nupic.research/blob/master/union_pooling/union_pooling/experiments/params/union_sdr_overlap/2048_baseline/5_trainingPasses.yaml).
+To obtain a baseline we used the simplest set of parameters. Specifically predictedActiveOverlapWeight was set to 0.0 to have no effect and the decay of cell poolingActivation was turned off. The full parameter set used for the 2048 cell baseline can be found [here](https://github.com/numenta/nupic.research/blob/master/union_pooling/union_pooling/experiments/params/union_sdr_overlap/2048_baseline/5_trainingPasses.yaml).
 
 Python script implementation of experiment is [here](https://github.com/numenta/nupic.research/blob/master/union_pooling/union_pooling/experiments/union_sdr_overlap/union_sdr_overlap_experiment.py).
 
