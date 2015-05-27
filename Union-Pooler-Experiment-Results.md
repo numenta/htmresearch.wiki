@@ -18,6 +18,14 @@ Note that this implies the Union Pooler was never trained.
 
 For the test phase, we run Temporal Memory-Union Pooler network once on each sequence with learning off. Afterwards, record a trace of Union SDRs. The control and experimental conditions were run separately, then we compute the overlap (intersection) between the two Union SDR traces.
 
+### Code and Parameters
+
+Parameters used for 2048 cell baseline:
+https://github.com/numenta/nupic.research/blob/master/union_pooling/union_pooling/experiments/params/union_sdr_overlap/2048_baseline/5_trainingPasses.yaml
+
+Python script implementation of experiment:
+https://github.com/numenta/nupic.research/blob/master/union_pooling/union_pooling/experiments/union_sdr_overlap/union_sdr_overlap_experiment.py
+
 ### Results
 
 Minimum union size is 40 (one SDR from TM). Maximum union size is 410 (20% of 2048).
