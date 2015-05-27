@@ -30,3 +30,4 @@ Minimum union size is 40 (one SDR from TM). Maximum union size is 410 (20% of 20
 Learning condition’s union size (left) close to non-learning condition (middle). Both conditions oscillate between these bounds growing linearly. Overlap (right) reaches about 120 on average, which is about 29% of maximum overlap.
 
 ![2048 Baseline](http://i.imgur.com/YJnqOKy.png?1)
+Direct [link](http://i.imgur.com/YJnqOKy.png?1)
