@@ -20,11 +20,9 @@ For the test phase, we run Temporal Memory-Union Pooler network once on each seq
 
 ### Code and Parameters
 
-Parameters used for 2048 cell baseline:
-https://github.com/numenta/nupic.research/blob/master/union_pooling/union_pooling/experiments/params/union_sdr_overlap/2048_baseline/5_trainingPasses.yaml
+Parameters used for 2048 cell baseline are [here](https://github.com/numenta/nupic.research/blob/master/union_pooling/union_pooling/experiments/params/union_sdr_overlap/2048_baseline/5_trainingPasses.yaml).
 
-Python script implementation of experiment:
-https://github.com/numenta/nupic.research/blob/master/union_pooling/union_pooling/experiments/union_sdr_overlap/union_sdr_overlap_experiment.py
+Python script implementation of experiment is [here](https://github.com/numenta/nupic.research/blob/master/union_pooling/union_pooling/experiments/union_sdr_overlap/union_sdr_overlap_experiment.py).
 
 ### Results
 
