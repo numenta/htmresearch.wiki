@@ -26,9 +26,17 @@ Python script implementation of experiment is [here](https://github.com/numenta/
 
 ### Results
 
+#### Baseline: 2048 columns, 8 cells per column
 Minimum union size is 40 (one SDR from TM). Maximum union size is 410 (20% of 2048).
-Learning condition’s union size (left) close to non-learning condition (middle). Both conditions oscillate between these bounds growing linearly. Overlap (right) reaches about 126 on average, which is about 30% of maximum overlap.
+Learning condition’s union size (left) close to non-learning condition (middle). Both conditions oscillate between these bounds growing linearly. Overlap (right) reaches 126 on average, which is about 30% of maximum overlap.
 
 ![2048 Baseline](http://i.imgur.com/YJnqOKy.png?1)
 
 Direct link to plot image [here](http://i.imgur.com/YJnqOKy.png?1)
+
+#### 2048 Columns, 32 Cells per column
+Same as the previous experiment with 32 cells per column. Overlap (right) reaches 112.5 on average, which is about 27% of maximum overlap.
+
+![2048 32 Cells per Column](http://i.imgur.com/IoDvDJ1.png)
+
+Direct link to plot image [here](http://i.imgur.com/IoDvDJ1.png)
