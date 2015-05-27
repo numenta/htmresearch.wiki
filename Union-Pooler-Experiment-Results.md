@@ -20,7 +20,7 @@ For the test phase, we run Temporal Memory-Union Pooler network once on each seq
 
 ### Code and Parameters
 
-To obtain a baseline we used the simplest set of parameters. Specifically predictedActiveOverlapWeight was set to 0.0 to have no effect and the decay of cell poolingActivation was turned off. The full parameter set used for the 2048 cell baseline can be found [here](https://github.com/numenta/nupic.research/blob/master/union_pooling/union_pooling/experiments/params/union_sdr_overlap/2048_baseline/5_trainingPasses.yaml).
+To obtain a baseline we used the simplest set of parameters. Specifically predictedActiveOverlapWeight was set to 0.0 to have no effect and the decay of cell poolingActivation was turned off. The full parameter set used for the 2048 cell baseline can be found [here](https://github.com/numenta/nupic.research/blob/master/union_pooling/union_pooling/experiments/union_sdr_overlap/params/2048_baseline/5_trainingPasses.yaml).
 
 Python script implementation of experiment is [here](https://github.com/numenta/nupic.research/blob/master/union_pooling/union_pooling/experiments/union_sdr_overlap/union_sdr_overlap_experiment.py).
 
