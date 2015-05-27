@@ -31,4 +31,4 @@ Learning condition’s union size (left) close to non-learning condition (middle
 
 ![2048 Baseline](http://i.imgur.com/YJnqOKy.png?1)
 
-Direct [link] to plot image. (http://i.imgur.com/YJnqOKy.png?1)
+Direct link to plot image [here](http://i.imgur.com/YJnqOKy.png?1)
