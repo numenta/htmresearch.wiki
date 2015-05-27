@@ -27,7 +27,7 @@ Python script implementation of experiment is [here](https://github.com/numenta/
 ### Results
 
 Minimum union size is 40 (one SDR from TM). Maximum union size is 410 (20% of 2048).
-Learning condition’s union size (left) close to non-learning condition (middle). Both conditions oscillate between these bounds growing linearly. Overlap (right) reaches about 120 on average, which is about 29% of maximum overlap.
+Learning condition’s union size (left) close to non-learning condition (middle). Both conditions oscillate between these bounds growing linearly. Overlap (right) reaches about 126 on average, which is about 30% of maximum overlap.
 
 ![2048 Baseline](http://i.imgur.com/YJnqOKy.png?1)
 
