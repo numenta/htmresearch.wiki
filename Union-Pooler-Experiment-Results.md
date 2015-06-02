@@ -5,7 +5,6 @@ The idea of this experiment is to compare the overlap between the union SDRs tha
 ### Procedure 
 
 Generate a set of sequences of unique SDRs. 
-
 Create a Temporal-Memory-to-Union-Pooler network. 
 
 For training there are two conditions:
@@ -40,3 +39,24 @@ Same as the previous experiment with 32 cells per column. Overlap (right) reache
 ![2048 32 Cells per Column](http://i.imgur.com/IoDvDJ1.png)
 
 Direct link to plot image [here](http://i.imgur.com/IoDvDJ1.png)
+
+## Experiment 2: Union SDR Capacity
+
+The idea of this experiment is to explore the limits of the distinctness of Union Pooler's union SDR.
+
+### Procedure 
+
+Generate a set of sequences of unique SDRs. 
+Create a Temporal-Memory-to-Union-Pooler network. 
+
+For training run the Temporal Memory only on all the sequences with learning on. Perform two training passes of all the sequences.
+
+For the test phase, run Temporal Memory-Union Pooler network once on each sequence with learning off. At the end of each sequence, records the current Union SDR from the Union Pooler. The measure is based on the overlap (AKA distinctness confusion) between two Union SDRs from the recorded set. More specifically, we take the average overlap across each unique tuple in the recorded set of Union SDRs. 
+
+### Code and Parameters
+
+The parameter sets were based on Experiment 1's. The sequence length was 13 to ensure that the Union Pooler capacity limit of 20% was reached. The exact parameter files can be found [here]().
+
+Python script implementation of experiment is [here]().
+
+### Results
