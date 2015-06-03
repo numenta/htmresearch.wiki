@@ -60,5 +60,8 @@ The parameter sets were based on Experiment 1's. The sequence length was 13 to e
 Python script implementation of experiment is [here](https://github.com/numenta/nupic.research/blob/master/union_pooling/union_pooling/experiments/capacity/capacity_experiment.py).
 
 ### Results
-IN PROGRESS
+
+#### 2048 columns, 8 cells per column
+
+
 
