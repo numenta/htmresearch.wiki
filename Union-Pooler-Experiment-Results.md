@@ -1,11 +1,11 @@
 ## Experiment 1: Union SDR Overlap
 
-The idea of this experiment is to compare the overlap between the union SDRs that the Union Pooler creates in the case where the Temporal Memory has learned and in the case where it has not.
+The idea of this experiment is to compare the overlap between the Union SDRs that the Union Pooler creates in the case where the Temporal Memory has learned and in the case where it has not.
 
 ### Procedure 
 
 Generate a set of sequences of unique SDRs. 
-Create a Temporal-Memory-to-Union-Pooler network. 
+Create a Temporal-Memory-Union-Pooler network. 
 
 For training there are two conditions:
 
@@ -42,16 +42,16 @@ Direct link to plot image [here](http://i.imgur.com/IoDvDJ1.png)
 
 ## Experiment 2: Union SDR Capacity
 
-The idea of this experiment is to explore the limits of the distinctness of Union Pooler's union SDR.
+The idea of this experiment is to explore the limits of the distinctness confusion (based on overlap) of the Union Pooler's union SDR. How much do these pooled representations overlap for different sequences? We also want to see, on average, if the overlap between the Union SDRs of two _different_ learned sequences is less than the overlap between the Union SDR of a learned sequence and that of an unlearned sequence. This would demonstrate that Union SDRs of different sequences are farther apart than the learned and unlearned Union SDRs of the same sequence (on average).
 
 ### Procedure 
 
 Generate a set of sequences of unique SDRs. 
-Create a Temporal-Memory-to-Union-Pooler network. 
+Create a Temporal-Memory-Union-Pooler network. 
 
-For training run the Temporal Memory only on all the sequences with learning on. Perform two training passes of all the sequences.
+For training run only the Temporal Memory on each sequence with learning on. Perform two training passes on each sequence with resets after each sequence presentation.
 
-For the test phase, run Temporal Memory-Union Pooler network once on each sequence with learning off. At the end of each sequence, records the current Union SDR from the Union Pooler. The measure is based on the overlap (AKA distinctness confusion) between two Union SDRs from the recorded set. More specifically, we take the average overlap across each unique tuple in the recorded set of Union SDRs. 
+For the test phase, run Temporal Memory-Union Pooler network once on each sequence with learning off. At the end of each sequence, we record the current Union SDR from the Union Pooler. Afterwards we compute the distinctness confusion of the recorded set of Union SDRs. This is the average, across every unique 2-tuple of Union SDRs in the set, of the overlap between a pair of Union SDRs from the recorded set. 
 
 ### Code and Parameters
 
@@ -60,5 +60,5 @@ The parameter sets were based on Experiment 1's. The sequence length was 13 to e
 Python script implementation of experiment is [here](https://github.com/numenta/nupic.research/blob/master/union_pooling/union_pooling/experiments/capacity/capacity_experiment.py).
 
 ### Results
-
+IN PROGRESS
 
