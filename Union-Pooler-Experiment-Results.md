@@ -53,6 +53,8 @@ For training run only the Temporal Memory on each sequence with learning on. Per
 
 For the test phase, run Temporal Memory-Union Pooler network once on each sequence with learning off. At the end of each sequence, we record the current Union SDR from the Union Pooler. Afterwards we compute the distinctness confusion of the recorded set of Union SDRs. This is the average, across every unique 2-tuple of Union SDRs in the set, of the overlap between a pair of Union SDRs from the recorded set. 
 
+We checked that two conditions held during the test phase: 1) the number of bursting columns in TM was 0 on average and 2) the number of active cells in TM on average equaled to the number of active columns (i.e., one cell per column)
+
 ### Code and Parameters
 
 The parameter sets were based on Experiment 1's. The sequence length was 13 to ensure that the Union Pooler capacity limit of 20% was reached. The exact parameter files can be found [here](https://github.com/numenta/nupic.research/tree/master/union_pooling/union_pooling/experiments/capacity/params).
