@@ -63,6 +63,9 @@ Python script implementation of experiment is [here](https://github.com/numenta/
 
 ### Results
 
+Recall in experiment 1, the max overlap was 126 on average. We found that the distinctnesses for different sequences were lower that this on average. Note that the x-axises in the plots below are on a logarithmic scale and the apparent growth in slower than what might appear at first glance.
+From the 1024 to the 2048 condition the overlap essentially doubles. Although the max distinctness grows with increased amounts of sequences the confidence intervals about the mean remain tight.
+
 #### 1024 columns, 8 cells per column
 
 ![1024; 8 Cells per Column](http://i.imgur.com/NcWEODy.png)
