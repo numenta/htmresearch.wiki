@@ -61,7 +61,16 @@ Python script implementation of experiment is [here](https://github.com/numenta/
 
 ### Results
 
+#### 1024 columns, 8 cells per column
+
+![1024; 8 Cells per Column](http://i.imgur.com/NcWEODy.png)
+
+Direct link to plot image [here](http://i.imgur.com/NcWEODy.png)
+
 #### 2048 columns, 8 cells per column
 
+![2048; 8 Cells per Column](http://i.imgur.com/7uSTCLw.png)
+
+Direct link to plot image [here](http://i.imgur.com/7uSTCLw.png)
 
 
