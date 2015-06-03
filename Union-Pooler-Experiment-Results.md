@@ -55,9 +55,10 @@ For the test phase, run Temporal Memory-Union Pooler network once on each sequen
 
 ### Code and Parameters
 
-*** WORK IN PROGRESS ***
-The parameter sets were based on Experiment 1's. The sequence length was 13 to ensure that the Union Pooler capacity limit of 20% was reached. The exact parameter files can be found [here]().
+The parameter sets were based on Experiment 1's. The sequence length was 13 to ensure that the Union Pooler capacity limit of 20% was reached. The exact parameter files can be found [here](https://github.com/numenta/nupic.research/tree/master/union_pooling/union_pooling/experiments/capacity/params).
 
-Python script implementation of experiment is [here]().
+Python script implementation of experiment is [here](https://github.com/numenta/nupic.research/blob/master/union_pooling/union_pooling/experiments/capacity/capacity_experiment.py).
 
 ### Results
+
+
