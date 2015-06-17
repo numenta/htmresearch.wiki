@@ -4,7 +4,7 @@ The temporal pooler attempts to form stable and unique representations of input 
 active columns. In fact the first implementation inherits from the spatial pooler.
 
 If a column is sufficiently activated by inputs that were predicted in the
-Temporal Memory, it enters a "pooling mode." A pooling column can, for a limited period, maintain active column status even without receiving any bottom-up input activity. This is implemented using a kind of "activation" for each column. When the activation drops to 0 it loses its pooling status. Whenever significant predicted input returns to a column's synapses, its activation is reset. Note, that in this temporal pooler there is only one cell per column and there is no temporal memory.
+Temporal Memory, it enters a "pooling mode." A pooling column can, for a limited period, maintain active column status even without receiving any bottom-up input activity. This is implemented using a kind of "activation" for each column. When the activation drops to 0 it loses its pooling status. Whenever significant predicted input returns to a column's synapses, its activation is reset. The Temporal Pooler can be thought of as a particular kind of Spatial Pooler. One terminology note is that instead of referring to active columns we speak of active cells in the Temporal Pooler.
 
 Pseudocode:
 
