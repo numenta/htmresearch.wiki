@@ -1,7 +1,6 @@
 [temporal_pooler.py](https://github.com/numenta/nupic.research/blob/master/sensorimotor/sensorimotor/temporal_pooler.py) pseudocode
 
-The temporal pooler attempts to form stable and unique representations of input sequences of active cells from Temporal Memory, but only if those cells were correctly predicted by Temporal Memory. If the active cell sequence was not predicted, a competition, similar to that of the spatial pooler's, is used to select
-active columns. In fact the first implementation inherits from the spatial pooler.
+The temporal pooler attempts to form stable and unique representations of input sequences of active cells from Temporal Memory, but only if those cells were correctly predicted by Temporal Memory. A competition, similar to that of the spatial pooler's, is used to select active cells. In fact the first implementation inherits from the spatial pooler.
 
 If a column is sufficiently activated by inputs that were predicted in the
 Temporal Memory, it enters a "pooling mode." A pooling column can, for a limited period, maintain active column status even without receiving any bottom-up input activity. This is implemented using a kind of "activation" for each column. When the activation drops to 0 it loses its pooling status. Whenever significant predicted input returns to a column's synapses, its activation is reset. The Temporal Pooler can be thought of as a particular kind of Spatial Pooler. One terminology note is that instead of referring to active columns we speak of active cells in the Temporal Pooler.
