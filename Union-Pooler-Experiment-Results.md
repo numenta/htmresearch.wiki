@@ -9,9 +9,9 @@ Create a Temporal-Memory-Union-Pooler network.
 
 For training there are two conditions:
 
-1) Control condition: No training at all
+1. Control condition: No training at all
 
-2) Experimental condition: Only train Temporal Memory 
+2. Experimental condition: Only train Temporal Memory 
 
 Note that this implies the Union Pooler was never trained.
 
