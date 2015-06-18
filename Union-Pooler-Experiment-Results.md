@@ -80,25 +80,25 @@ Direct link to plot image [here](http://i.imgur.com/7uSTCLw.png)
 
 ## Experiment 3: Union Pooler Noise Robustness
 
-Characterize the noise robustness of the UnionPooler to various
-perturbations. Explore trade-off between remaining stable to noise yet still
-changing when sequence actually changes.
+The goal of this experiment is to characterize the noise robustness of the Union Pooler to various amount of noise. We also want to explore the trade-off between the Union SDR remaining stable to noise but still being able to change when the actual sequence does change. 
 
 ### Procedure 
 
-Data: Sequences generated from an alphabet. Patterns do not overlap between
-sequences.
+Data: Sequences generated from an alphabet. Each pattern is different across all sequences.
 
-Train Phase: Train network on sequences for some number of repetitions, then train KNN Classifier on sequences learning the same category label for each element in the sequence
+Train Phase: Train TM-UP network on sequences for some number of repetitions, then train KNN Classifier on the output of Union Pooler learning the same category label for each Union SDR produced during the sequence presentation
 
 Test phase: For a number of test presentations, select one of the sequences randomly. For each presentation of an element in the sequence there is a chance that the next pattern in the sequence is not shown. Specifically, the following perturbations may occur:
 
   1) Substitute the expected pattern with another pattern randomly selected from all alphabet patterns
+
   2) Skip over the expected pattern and present the next pattern in the sequence
+
   3) Add in a pattern randomly selected from all alphabet patterns putting off the expected pattern one time step
+
   4) Jump to the start of another randomly selected sequence
 
-Given that a perturbation will occur for a given pattern presentation, the chance of a sequence jump is controlled by a parameter `sequenceJumpPerturbationChance`. The chance of each of the other perturbations was `(1 - sequenceJumpPerturbationChance / 3`. During the test phase, for each pattern presented to the network, we record the KNN Classifier's classification of the Union SDR. The ground truth is taken to be the label of the current sequence being presented to network. This implies that even for perturbations 1-3, the correct classification should still be that of the current sequence. Since perturbation 4 changes the sequence, it also changes the correct classification. Finally the rate of correct classifications is computed.
+Given that a perturbation will occur for a given pattern presentation, the chance of a sequence jump is controlled by a parameter `sequenceJumpPerturbationChance`. The chance of each of the other perturbations was `(1 - sequenceJumpPerturbationChance) / 3`. During the test phase, for each pattern presented to the network, we record the KNN Classifier's classification of the Union SDR. The ground truth is taken to be the label of the current sequence being presented to network. This implies that even for perturbations 1-3, the correct classification should still be that of the current sequence. Since perturbation 4 changes the sequence, it also changes the correct classification. Finally the rate of correct classifications is computed.
 
 ### Code and Parameters
 
