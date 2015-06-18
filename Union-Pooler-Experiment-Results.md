@@ -90,13 +90,13 @@ Train Phase: Train TM-UP network on sequences for some number of repetitions, th
 
 Test phase: For a number of test presentations, select one of the sequences randomly. For each presentation of an element in the sequence there is a chance that the next pattern in the sequence is not shown. Specifically, the following perturbations may occur:
 
-  1) Substitute the expected pattern with another pattern randomly selected from all alphabet patterns
+  1. Substitute the expected pattern with another pattern randomly selected from all alphabet patterns
 
-  2) Skip over the expected pattern and present the next pattern in the sequence
+  2. Skip over the expected pattern and present the next pattern in the sequence
 
-  3) Add in a pattern randomly selected from all alphabet patterns putting off the expected pattern one time step
+  3. Add in a pattern randomly selected from all alphabet patterns putting off the expected pattern one time step
 
-  4) Jump to the start of another randomly selected sequence
+  4. Jump to the start of another randomly selected sequence
 
 Given that a perturbation will occur for a given pattern presentation, the chance of a sequence jump is controlled by the `sequenceJumpPerturbationChance` parameter. The chance of each other perturbation was `(1 - sequenceJumpPerturbationChance) / 3`. During the test phase, for each pattern presented to the network, we recorded the KNN Classifier's classification of the Union SDR. The ground truth is taken to be the label of the current sequence being presented to network. This implies that for perturbations 1-3, the correct classification should still be that of the current sequence. Since perturbation 4 changes the sequence, the correct classification also changes. Finally the rate of correct classifications is computed.
 
