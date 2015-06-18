@@ -98,21 +98,21 @@ Test phase: For a number of test presentations, select one of the sequences rand
 
   4) Jump to the start of another randomly selected sequence
 
-Given that a perturbation will occur for a given pattern presentation, the chance of a sequence jump is controlled by a parameter `sequenceJumpPerturbationChance`. The chance of each of the other perturbations was `(1 - sequenceJumpPerturbationChance) / 3`. During the test phase, for each pattern presented to the network, we record the KNN Classifier's classification of the Union SDR. The ground truth is taken to be the label of the current sequence being presented to network. This implies that even for perturbations 1-3, the correct classification should still be that of the current sequence. Since perturbation 4 changes the sequence, it also changes the correct classification. Finally the rate of correct classifications is computed.
+Given that a perturbation will occur for a given pattern presentation, the chance of a sequence jump is controlled by the `sequenceJumpPerturbationChance` parameter. The chance of each other perturbation was `(1 - sequenceJumpPerturbationChance) / 3`. During the test phase, for each pattern presented to the network, we recorded the KNN Classifier's classification of the Union SDR. The ground truth is taken to be the label of the current sequence being presented to network. This implies that for perturbations 1-3, the correct classification should still be that of the current sequence. Since perturbation 4 changes the sequence, the correct classification also changes. Finally the rate of correct classifications is computed.
 
 ### Code and Parameters
 
-The full parameter set used for the 2048 cell baseline can be found [here](https://github.com/numenta/nupic.research/tree/master/union_pooling/union_pooling/experiments/noise_robustness/params).
+There are two parameter sets: one with Union SDR size at 20% and another at 2%. There were a range of perturbation rates from 0-90% for these two sets. Given that a perturbation will occur for a given pattern presentation, the chance of a sequence jump was fixed 5% for all conditions.
 
-There is a set of parameter with a Union SDR size of 20% and a size of 2%. For each of these two sets there were a range of perturbation rates from 0-90%. Given that a perturbation will occur for a given pattern presentation, the chance of a sequence jump was 5%.
+The full parameter set can be found [here](https://github.com/numenta/nupic.research/tree/master/union_pooling/union_pooling/experiments/noise_robustness/params).
 
 Python script implementation of experiment is [here](https://github.com/numenta/nupic.research/tree/master/union_pooling/union_pooling/experiments/noise_robustness).
 
 ### Results
 
-#### Baseline: 2048 columns, Max Union SDR size of 20%
-
 *** IN PROGRESS ***
+
+#### Baseline: 2048 columns, Max Union SDR size of 20%
 
 ![2048 Baseline](url)
 
