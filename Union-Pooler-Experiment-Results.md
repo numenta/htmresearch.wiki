@@ -114,10 +114,13 @@ Python script implementation of experiment is [here](https://github.com/numenta/
 
 *** IN PROGRESS ***
 
-#### Baseline: 2048 columns, Max Union SDR size of 20%
+#### 2048 columns, Max Union SDR size of 20%
 
-![2048 Baseline](url)
+![Comparing Perturbation Types](http://i.imgur.com/KD9kLuh.png)
+Direct link to plot image [here](http://i.imgur.com/KD9kLuh.png)
 
-Direct link to plot image [here](url)
+![Fixed Number of Substitutions](http://i.imgur.com/eaGRB9a.png)
+Direct link to plot image [here](http://i.imgur.com/eaGRB9a.png)
+
 
 
