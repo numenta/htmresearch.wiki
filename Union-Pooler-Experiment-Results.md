@@ -78,9 +78,9 @@ Direct link to plot image [here](http://i.imgur.com/NcWEODy.png)
 
 Direct link to plot image [here](http://i.imgur.com/7uSTCLw.png)
 
-## Experiment 3: Union Pooler Noise Robustness
+## Experiment 3: Union Pooler Variation Robustness
 
-The goal of this experiment is to characterize the noise robustness of the Union Pooler to various amount of noise. We also want to explore the trade-off between the Union SDR remaining stable to noise but still being able to change when the actual sequence does change. 
+The goal of this experiment is to characterize the robustness of the Union Pooler to various amount of variations or perturbations in the input data stream. We also want to explore the trade-off between the Union SDR remaining stable to noise, yet still being responsive to situations where the entire sequence being shown does change. 
 
 ### Procedure 
 
