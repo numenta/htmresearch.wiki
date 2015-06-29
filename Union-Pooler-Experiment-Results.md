@@ -86,7 +86,7 @@ The goal of this experiment is to characterize the robustness of the Union Poole
 
 Data: Sequences generated from an alphabet. Each pattern is different across all sequences.
 
-Train Phase: Train TM-UP network on sequences for some number of repetitions, then train KNN Classifier on the output of Union Pooler learning the same category label for each Union SDR produced during the sequence presentation
+Train Phase: Train TM-UP network on sequences for some number of repetitions. Then train a KNN Classifier on the output of Union Pooler during the presentation of a single sequence. Here the classifier learns to associate each Union SDR output during the sequence presentation with the same class label of the particular sequence.
 
 Test phase: For a number of test presentations, select one of the sequences randomly. For each presentation of an element in the sequence there is a chance that the next pattern in the sequence is not shown. Specifically, the following perturbations may occur:
 
@@ -98,15 +98,17 @@ Test phase: For a number of test presentations, select one of the sequences rand
 
   4. Jump to the start of another randomly selected sequence
 
-Given that a perturbation will occur for a given pattern presentation, the chance of a sequence jump is controlled by the `sequenceJumpPerturbationChance` parameter. The chance of each other perturbation was `(1 - sequenceJumpPerturbationChance) / 3`. During the test phase, for each pattern presented to the network, we recorded the KNN Classifier's classification of the Union SDR. The ground truth is taken to be the label of the current sequence being presented to network. This implies that for perturbations 1-3, the correct classification should still be that of the current sequence. Since perturbation 4 changes the sequence, the correct classification also changes. Finally the rate of correct classifications is computed.
+Given that a perturbation will occur for a given pattern presentation, the chance of a sequence jump is controlled by the `sequenceJumpPerturbationChance` parameter. The chance of each other perturbation was `(1 - sequenceJumpPerturbationChance) / 3`. 
+
+During the test phase, for each pattern presented to the network, we recorded the KNN Classifier's classification of the Union SDR. The ground truth is taken to be the label of the current sequence being presented to network. This implies that for perturbations 1-3, the correct classification should still be that of the current sequence. Since perturbation 4 changes the sequence, the correct classification also changes. Finally the rate of correct classifications is computed.
 
 ### Code and Parameters
 
 There are two parameter sets: one with Union SDR size at 20% and another at 2%. There were a range of perturbation rates from 0-90% for these two sets. Given that a perturbation will occur for a given pattern presentation, the chance of a sequence jump was fixed 5% for all conditions.
 
-The full parameter set can be found [here](https://github.com/numenta/nupic.research/tree/master/union_pooling/union_pooling/experiments/noise_robustness/params).
+The full parameter set can be found [here](https://github.com/numenta/nupic.research/tree/master/union_pooling/union_pooling/experiments/variation_robustness/params).
 
-Python script implementation of experiment is [here](https://github.com/numenta/nupic.research/tree/master/union_pooling/union_pooling/experiments/noise_robustness).
+Python script implementation of experiment is [here](https://github.com/numenta/nupic.research/tree/master/union_pooling/union_pooling/experiments/variation_robustness).
 
 ### Results
 
