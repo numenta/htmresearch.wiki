@@ -98,7 +98,7 @@ Test phase: For a number of test presentations, select one of the sequences rand
 
 In the standard case, given that a perturbation is to occur for a given pattern presentation, the perturbation type is selected randomly among the above 3 options with equal likelihood. 
 
-During the test phase, for each pattern presented to the network, we recorded the KNN Classifier's classification of the Union SDR. The ground truth is taken to be the label of the current sequence being presented to network. This implies that for perturbations 1-3, the correct classification should still be that of the current sequence. Since perturbation 4 changes the sequence, the correct classification also changes. Finally the rate of correct classifications is computed.
+During the test phase, for each pattern presented to the network, we recorded the KNN Classifier's classification of the Union SDR. The ground truth is taken to be the label of the current sequence being presented to network. This implies that for perturbations 1-3, the correct classification should still be that of the current sequence. To summarize, the average rate of correct classifications during the test phase is computed.
 
 ### Code and Parameters
 
@@ -110,9 +110,9 @@ Python script implementation of experiment is [here](https://github.com/numenta/
 
 ### Results
 
-*** IN PROGRESS ***
+#### Comparing Perturbation Types (2048 columns) 
 
-#### 2048 columns, Max Union SDR size of 20%
+Here we plot the classification accuracy as a function of increasing perturbation rate. 
 
 ![Comparing Perturbation Types](http://i.imgur.com/KD9kLuh.png)
 Direct link to plot image [here](http://i.imgur.com/KD9kLuh.png)
