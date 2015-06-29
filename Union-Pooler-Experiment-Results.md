@@ -112,10 +112,14 @@ Python script implementation of experiment is [here](https://github.com/numenta/
 
 #### Comparing Perturbation Types (2048 columns) 
 
-Here we plot the classification accuracy as a function of increasing perturbation rate. 
+Here we plot the classification accuracy as a function of increasing perturbation rate. The red and purple conditions are the "baselines" for equally likely perturbations of the 3 types. The 20% condition boasts better performance. The other three conditions explore having only one type of perturbation at a time with a 20% Union SDR limit. 
 
 ![Comparing Perturbation Types](http://i.imgur.com/KD9kLuh.png)
 Direct link to plot image [here](http://i.imgur.com/KD9kLuh.png)
+
+#### Fixed Substitution Variation (2048 columns) 
+
+In this variation we more strictly controlled for the number of perturbations that occurred. Rather than adding perturbations randomly, we tested an exact number of substitution-only perturbations at random locations in the sequence. The conditions for number of perturbations ranged from 0 to the length of the sequences tested (13). The classification scoring method was the same as in the original test. We found similar classification performance to the original test.
 
 ![Fixed Number of Substitutions](http://i.imgur.com/eaGRB9a.png)
 Direct link to plot image [here](http://i.imgur.com/eaGRB9a.png)
