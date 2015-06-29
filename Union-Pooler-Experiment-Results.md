@@ -96,9 +96,7 @@ Test phase: For a number of test presentations, select one of the sequences rand
 
   3. Add in a pattern randomly selected from all alphabet patterns putting off the expected pattern one time step
 
-  4. Jump to the start of another randomly selected sequence
-
-Given that a perturbation will occur for a given pattern presentation, the chance of a sequence jump is controlled by the `sequenceJumpPerturbationChance` parameter. The chance of each other perturbation was `(1 - sequenceJumpPerturbationChance) / 3`. 
+In the standard case, given that a perturbation is to occur for a given pattern presentation, the perturbation type is selected randomly among the above 3 options with equal likelihood. 
 
 During the test phase, for each pattern presented to the network, we recorded the KNN Classifier's classification of the Union SDR. The ground truth is taken to be the label of the current sequence being presented to network. This implies that for perturbations 1-3, the correct classification should still be that of the current sequence. Since perturbation 4 changes the sequence, the correct classification also changes. Finally the rate of correct classifications is computed.
 
