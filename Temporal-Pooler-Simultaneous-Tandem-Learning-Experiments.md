@@ -21,9 +21,9 @@ Experiment parameters: Online learning, 2 worlds x 10 elements, Reasonable TM-TP
 
 Results: The TP representation doesn't become stable in 1 training pass, but did after two (pictured)
 
-![Exp 1](http://imgur.com/V4yyI3M)
+![Exp 1](http://i.imgur.com/V4yyI3M.png)
 
-Direct link to plot image [here](http://imgur.com/V4yyI3M)
+Direct link to plot image [here](http://i.imgur.com/V4yyI3M.png)
 
 
 
