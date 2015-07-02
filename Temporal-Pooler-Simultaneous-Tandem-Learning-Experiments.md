@@ -17,7 +17,7 @@ At this point we saw that the reasonable parameters with one pass learning gave 
 ## Temporal Pooler Stability Experiment
 Question: Does the Temporal Pooler representation become stable in 2 training repetitions?
 
-Experiment parameters: Online learning, 2 worlds x 10 elements, Reasonable TM-TP params
+Experiment parameters: One pass learning, 2 worlds x 10 elements, Reasonable TM-TP params
 
 Results: The TP representation doesn't become stable in 1 training pass, but did after two (pictured)
 
@@ -25,6 +25,15 @@ Results: The TP representation doesn't become stable in 1 training pass, but did
 
 Direct link to plot image [here](http://i.imgur.com/V4yyI3M.png)
 
+## Distinctness Scalability Experiment
+Question: Will two repetition tandem learning fail if there are many worlds?
 
+Experiment parameters: Vary worlds, reasonable TM-TP params
+
+Results: Two-repetition one-pass learning works acceptable and comparably to earlier results in terms of distinctness
+
+![Exp 2](http://i.imgur.com/YEOKN4z.png)
+
+Direct link to plot image [here](http://i.imgur.com/YEOKN4z.png)
 
 The code for the experiments described on this page can be found here: https://github.com/numenta/nupic.research/tree/master/sensorimotor/experiments/capacity
