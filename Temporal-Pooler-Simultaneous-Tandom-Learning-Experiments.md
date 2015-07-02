@@ -6,13 +6,13 @@ Initially we explored a number of variations on the basic Sensorimotor Capacity 
 * Vary number of worlds vs. Vary number of elements
 * Strict vs. reasonable parameter sets for Temporal Memory and Temporal Pooler
 * One pass (simultaneous) learning vs. two pass (TM first then TP) learning
-* Regular vs. Slow (slower increments and more repetitions) Temporal Pooler learning 
+* Regular vs. Slow (slower increments and more repetitions; 3x and 10x) Temporal Pooler learning 
 
 Given these options, a lot of experiments corresponding to the possible combinations. We generally found:
-* Same to worse performance for one pass learning
-* Same to improved performance for slow learning 
+* Same (for vary worlds) to worse (for vary elements) performance for one pass learning
+* Same (for vary worlds) to improved (for vary elements) performance for slow learning 
 
-At this point we decided to focus on Vary Worlds, Reasonable parameter, and Regular TP learning rate.
+At this point we saw that the reasonable parameters with one pass learning gave reasonable performance so we decided to focus on Vary Worlds, Reasonable parameter, and Regular TP learning rate. Next, we report some more target experiments assessing tandem learning.
 
 
 
