@@ -1,4 +1,4 @@
-#Temporal Pooler Simultaneous / Tandem Learning Experiments
+# Overview
 
 These Experiments explore the feasibility of training both the Temporal Memory and Temporal Pooler simultaneously in a TM-to-TP network. We used the Sensorimotor Capacity Experiment as the test bed, which trains on exhaustive sweeps of the world and tests on random sweeps. The primary measures of performance were Temporal Pooler stability (confusion) and distinctness (confusion).
 
