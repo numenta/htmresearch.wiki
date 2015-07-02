@@ -30,10 +30,31 @@ Question: Will two repetition tandem learning fail if there are many worlds?
 
 Experiment parameters: Vary worlds, reasonable TM-TP params
 
-Results: Two-repetition one-pass learning works acceptable and comparably to earlier results in terms of distinctness
+Results: Two-repetition one-pass learning works acceptable and comparably to earlier results in terms of distinctness. In the plot below the left two columns show two-repetition results while the right two show three-repetition results. The first and third columns give means; the second and fourth maximums (to understand the worst case)
 
 ![Exp 2](http://i.imgur.com/YEOKN4z.png)
 
 Direct link to plot image [here](http://i.imgur.com/YEOKN4z.png)
+
+## Permanence Learning Increments
+
+Question: Is pooling overlap (synPredictedInc parameter) doing most of the work in Temporal Pooler learning?
+
+Experiment parameters: Vary worlds, reasonable TM-TP params, one-pass learning, 3 learning repetitions
+
+Results: In the plot below we turn off the standard learning parameter, synPerActiveIn. This leaves only synPredictedInc controlling learning since the standard decrement parameter for Temporal Pooler is set to 0.0. If anything, performance improved when synPredictedInc was turned off, suggesting that "pooling overlap" is doing the bulk of the work.
+
+![Exp 3](http://i.imgur.com/5xVXLwA.png)
+
+Direct link to plot image [here](http://i.imgur.com/5xVXLwA.png)
+
+## Summary
+
+Online learning is comparable to offline learning in many conditions tested. 
+* Reasonable performance after two learning repetitions
+* Two-rep learning is robust to increasing number of worlds
+* Online comparable to offline in stability convergence
+“Pooling overlap” is doing most of the work in Temporal Pooler learning
+
 
 The code for the experiments described on this page can be found here: https://github.com/numenta/nupic.research/tree/master/sensorimotor/experiments/capacity
