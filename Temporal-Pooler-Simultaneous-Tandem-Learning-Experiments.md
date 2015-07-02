@@ -48,6 +48,26 @@ Results: In the plot below we turn off the standard learning parameter, synPerAc
 
 Direct link to plot image [here](http://i.imgur.com/5xVXLwA.png)
 
+## Stability Convergence Time
+
+Question: How does stability confusion behave over time?
+
+Design: Generate a set of sequence based on exhaustive sweeps of worlds as before. Repeat a series of train-test runs:
+* Run TM & TP with one-pass / tandem learning on a subsequence
+* Clear TP monitoring records (including stability)
+* Run test phase with random movements
+* Record stability mean and max
+
+Experiment parameters: 20 worlds x 10 elements, Reasonable TM-TP, Many learning repetitions, Sequence piece size
+
+Measure: Stability confusion mean and max after each test period
+
+Results: We found comparable stability confusion convergence between one-pass and two-pass learning methods (see plot).
+
+![Exp 4](http://i.imgur.com/INYjIDw.png)
+
+Direct link to plot image [here](http://i.imgur.com/INYjIDw.png)
+
 ## Summary
 
 Online learning is comparable to offline learning in many conditions tested. 
