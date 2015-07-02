@@ -78,4 +78,4 @@ Online learning is comparable to offline learning in many conditions tested.
 “Pooling overlap” is doing most of the work in Temporal Pooler learning
 
 
-The code for the experiments described on this page can be found here: https://github.com/numenta/nupic.research/tree/master/sensorimotor/experiments/capacity
+Finally, the code for the experiments described on this page can be found here: https://github.com/numenta/nupic.research/tree/master/sensorimotor/experiments/capacity
