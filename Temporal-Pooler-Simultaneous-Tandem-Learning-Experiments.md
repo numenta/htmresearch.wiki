@@ -14,7 +14,7 @@ Given these options, a lot of experiments corresponding to the possible combinat
 
 At this point we saw that the reasonable parameters with one pass learning gave reasonable performance so we decided to focus on Vary Worlds, Reasonable parameter, and Regular TP learning rate. Next, we report some more target experiments assessing tandem learning.
 
-## Temporal Pooler Stability 
+## Temporal Pooler Stability Experiment
 Question: Does the Temporal Pooler representation become stable in 2 training repetitions?
 
 Experiment parameters: Online learning, 2 worlds x 10 elements, Reasonable TM-TP params
@@ -27,4 +27,4 @@ Direct link to plot image [here](http://i.imgur.com/V4yyI3M.png)
 
 
 
-The experiment code can be found here: https://github.com/numenta/nupic.research/tree/master/sensorimotor/experiments/capacity
+The code for the experiments described on this page can be found here: https://github.com/numenta/nupic.research/tree/master/sensorimotor/experiments/capacity
