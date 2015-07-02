@@ -74,6 +74,7 @@ Online learning is comparable to offline learning in many conditions tested.
 * Reasonable performance after two learning repetitions
 * Two-rep learning is robust to increasing number of worlds
 * Online comparable to offline in stability convergence
+
 “Pooling overlap” is doing most of the work in Temporal Pooler learning
 
 
