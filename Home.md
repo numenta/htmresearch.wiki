@@ -2,3 +2,4 @@
 - [Open Questions](https://github.com/numenta/nupic.research/wiki/Open-Questions)
 - [Occasional Meeting Notes and Progress Reports](https://github.com/numenta/nupic.research/wiki/Meeting-and-Progress-Notes)
 - [Capacity Test Results](https://github.com/numenta/nupic.research/wiki/Capacity-Test-Results)
+- [Overview of the Temporal Pooler](https://github.com/numenta/nupic.research/wiki/Overview-of-the-Temporal-Pooler)
