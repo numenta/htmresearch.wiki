@@ -63,7 +63,7 @@ Like in forward learning, the “post-synaptic cells” that determine whether l
  
     Whereas forward learning causes TP output bits that were active early in a sequence to continue to be active later in the sequence, backward learning has the opposite effect of causing TP output bits that are active late in a sequence to become active earlier in the sequence. Because the learning rules only operate on active predicted cells, the TP will only form stable representations of sequences that have previously been learned and therefore predicted by the TM. This prevents the TP from forming stable representations of random inputs that do not represent repeated temporal structure found in the input.
 
-Pseudocode for the learning rule is as follows:
+Pseudocode for the learning rules follows:
 
 <pre>
 For each time step t:
