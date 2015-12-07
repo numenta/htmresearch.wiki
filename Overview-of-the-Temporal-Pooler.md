@@ -70,25 +70,24 @@ For each time step t:
   For each column c:
     For each potentially connected synapse s:
 
-    # Standard SP learning rule
-    If columnActive(t, c):
-      If synapseActive(t, s):
+      # Standard SP learning rule
+      If columnActive(t, c):
+        If synapseActive(t, s):
+          increasePermanence(s)
+        Else:
+          decreasePermanence(s)
+  	
+      # Forward learning rule
+      if outputSDRActive(t, c) and synapseActivePredicted(t, s):
         increasePermanence(s)
-      Else:
-        decreasePermanence(s)
-	
-    # Forward learning rule
-    if outputSDRActive(t, c) and synapseActivePredicted(t, s):
-      increasePermanence(s)
-	
-    # Backward learning rule
-    for t’ in [t-n, t-n+1, … t-1]:
-      if outputSDRActive(t’, c) and synapseActivePredicted(t’, s):
-        increasePermanence(s)
+  	
+      # Backward learning rule
+      for t’ in [t-n, t-n+1, … t-1]:
+        if outputSDRActive(t’, c) and synapseActivePredicted(t’, s):
+          increasePermanence(s)
 </pre>
 
 Flow diagram of components of the temporal pooler:
-
 
  
 # Discussion
