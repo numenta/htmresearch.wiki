@@ -1,4 +1,4 @@
-This document describes the algorithm in union_temporal_pooler.py 
+This document describes the algorithm in [union_temporal_pooler.py](https://github.com/numenta/nupic.research/blob/master/htmresearch/algorithms/union_temporal_pooler.py)
 in nupic.research
  
 # Objective of this Writeup
@@ -89,6 +89,7 @@ For each time step t:
 
 Flow diagram of components of the temporal pooler:
 
+![Flow chart describing the algorithmic steps of the temporal pooler](https://raw.githubusercontent.com/wiki/numenta/nupic.research/files/temporal_pooler/tp_flowchart.png)
  
 # Discussion
 
@@ -112,4 +113,3 @@ The original CLA Whitepaper used the term temporal pooler to describe a particul
 In 2014 a second version of temporal pooling was implemented in nupic.research. This code is not in NuPIC (just in nupic.research). Some of the key ideas in that version were discussed in this email from Jeff: http://lists.numenta.org/pipermail/nupic_lists.numenta.org/2014-January/002662.html. Some experiments using this technique were done and reported here: https://github.com/numenta/nupic.research/wiki/Capacity-Test-Results and here: https://github.com/numenta/nupic.research/tree/master/projects/sensorimotor/cosyne_2015 
 
 In 2015 we are working with a third version of temporal pooling. This third version is what is described in this writeup. 
-
