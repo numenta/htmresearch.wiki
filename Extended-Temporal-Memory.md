@@ -1,4 +1,4 @@
-This document describes the algorithm in [extended_temporal_memory.py](https://github.com/numenta/nupic.research/blob/master/htmresearch/algorithms/extended_temporal_memory.py) in nupic.research.
+This document describes the algorithm in [extended_temporal_memory.py](https://github.com/numenta/nupic.research/blob/master/htmresearch/algorithms/extended_temporal_memory.py).
  
 # Summary
 Extended Temporal Memory (ETM) adds an improvement to regular Temporal Memory (TM), enabling learning from external input, such as motor efference copy, as well as from apical input, such as feedback from higher regions.
