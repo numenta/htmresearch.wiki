@@ -1,4 +1,3 @@
-
 [numenta/nupic.research](https://github.com/numenta/nupic.research) includes code that requires 
 `nupic.research.bindings`, a python package provided by the 
 [numenta/nupic.research.core](https://github.com/numenta/nupic.research.core) 
@@ -57,7 +56,7 @@ not-yet-canonicalized `nupic.core` feature branch:
 
     git fetch experimental-upstream
     git checkout -b MY_FEATURE_BRANCH-experimental experimental-upstream/master
-    git merge XYZ
+    git merge MY_FEATURE_BRANCH
     
 This should go smoothly, but you may need to resolve merge conflicts 
 before continuing.
