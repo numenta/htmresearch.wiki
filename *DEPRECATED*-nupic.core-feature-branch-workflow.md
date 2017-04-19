@@ -1,3 +1,9 @@
+_**The following is deprecated, should not apply to current practices, and left here for posterity.  These instructions may change or go away entirely at any time.  Follow at your own risk -- you have been warned. -AM 2017-04-19**_
+***
+
+
+
+
 [numenta/nupic.research](https://github.com/numenta/nupic.research) includes code that requires 
 `nupic.research.bindings`, a python package provided by the 
 [numenta/nupic.research.core](https://github.com/numenta/nupic.research.core) 
